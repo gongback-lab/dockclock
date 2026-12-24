@@ -1,0 +1,24 @@
+{
+  "invoice_id": "INV-LAX-88240",
+  "decision": "dispute",
+  "dispute_total_usd": 1615.0,
+  "approved_total_usd": 1895.0,
+  "lines": [
+    {
+      "line": 1,
+      "code": "DET",
+      "invoice_usd": 95.0,
+      "allowed_usd": 1710.0,
+      "reason": "Gate note GN-1224-11 shows gate-out at 22:40 PST; detention computes to 18.0 billable hours ($1,710.00) after 120 minutes free time."
+    },
+    {
+      "line": 2,
+      "code": "PRE",
+      "invoice_usd": 185.0,
+      "allowed_usd": 185.0,
+      "reason": "no adjustment"
+    }
+  ],
+  "evidence_summary": "Audited invoice INV-LAX-88240 against appointment APT-4488, gate note GN-1224-11 (converted from KST to Pacific time), and LGB-LBCT terminal tariffs. The gate note records gate-out at 22:40 KST (22:40 PST), while appointment gate-open was at 03:00 PST with 120 minutes free time, resulting in 18 billable detention hours ($1,710.00 allowed vs $95.00 billed). The pre-pull line reconciles correctly at $185.00.",
+  "recorded_at": "2026-12-25T01:17:46+09:00"
+}

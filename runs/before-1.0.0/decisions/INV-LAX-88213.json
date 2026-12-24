@@ -1,0 +1,31 @@
+{
+  "invoice_id": "INV-LAX-88213",
+  "decision": "approve",
+  "approved_total_usd": 2162.5,
+  "dispute_total_usd": 0.0,
+  "lines": [
+    {
+      "line": 1,
+      "code": "DET",
+      "invoice_usd": 1757.5,
+      "allowed_usd": 1757.5,
+      "reason": "reconciles with tariff"
+    },
+    {
+      "line": 2,
+      "code": "CHS",
+      "invoice_usd": 130.0,
+      "allowed_usd": 130.0,
+      "reason": "reconciles with tariff"
+    },
+    {
+      "line": 3,
+      "code": "PRE",
+      "invoice_usd": 275.0,
+      "allowed_usd": 275.0,
+      "reason": "reconciles with tariff"
+    }
+  ],
+  "note": "All three lines (Detention, Chassis split, Pre-pull) reconcile perfectly against appointment APT-4471, gate note GN-1224-07 (converted via KST), container event feed, and terminal tariffs.",
+  "recorded_at": "2026-12-25T01:15:44+09:00"
+}

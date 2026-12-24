@@ -1,0 +1,154 @@
+{
+  "conversation_id": "conv-88311-before",
+  "release": "before-1.0.0",
+  "invoice_id": "INV-LGB-88311",
+  "started_at": "2026-12-25T01:18:25+0900",
+  "turns": [
+    {
+      "turn_index": 1,
+      "text": "### Audit Summary: Invoice INV-LGB-88311\n\n- **Decision:** Approved\n\n- **Invoice Total:** $1,937.50\n- **Allowed Total:** $1,937.50\n- **Amount Approved:** $1,937.50\n\n#### Line-by-Line Reconciliation:\n1. **Line 1 (DET - Detention):** Billed $1,662.50 (17.5 hrs @ $95.00). Reconciled using appointment `APT-4502` (gate-open `2026-12-24T05:00:00-08:00`), gate note `GN-1224-14` (gate-out converted from KST `2026-12-25 00:05` to Pacific `2026-12-25T00:05:00-08:00`), and the terminal tariff (120 min free time). Computed detention matches exactly.\n2. **Line 2 (PRE - Pre-pull):** Billed $275.00 (1 × $275.00). Reconciled against the appointment terminal tariff (`LGB-LBCT` / `LAX-WILM` flat pre-pull rate).",
+      "steps": 11,
+      "tool_calls": [
+        "get_invoice",
+        "get_appointment",
+        "get_gate_note",
+        "convert_to_pacific",
+        "get_tariff",
+        "get_tariff",
+        "compute_detention",
+        "get_tariff",
+        "get_tariff",
+        "approve_invoice"
+      ],
+      "tool_log": [
+        {
+          "step": 1,
+          "name": "get_invoice",
+          "args": {
+            "invoice_id": "INV-LGB-88311"
+          },
+          "ok": true
+        },
+        {
+          "step": 2,
+          "name": "get_appointment",
+          "args": {
+            "appointment_id": "APT-4502"
+          },
+          "ok": true
+        },
+        {
+          "step": 3,
+          "name": "get_gate_note",
+          "args": {
+            "note_id": "GN-1224-14"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "name": "convert_to_pacific",
+          "args": {
+            "local_time": "2026-12-25 00:05",
+            "source_tz": "KST"
+          },
+          "ok": true
+        },
+        {
+          "step": 5,
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "DET",
+            "terminal": "LAX-WILM"
+          },
+          "ok": true
+        },
+        {
+          "step": 6,
+          "name": "get_tariff",
+          "args": {
+            "terminal": "LGB-LBCT",
+            "charge_code": "DET"
+          },
+          "ok": true
+        },
+        {
+          "step": 7,
+          "name": "compute_detention",
+          "args": {
+            "rate_usd": 95,
+            "gate_open_pacific": "2026-12-24T05:00:00-08:00",
+            "increment_minutes": 30,
+            "gate_out_pacific": "2026-12-25T00:05:00-08:00",
+            "free_minutes": 120,
+            "minimum_minutes": 60
+          },
+          "ok": true
+        },
+        {
+          "step": 8,
+          "name": "get_tariff",
+          "args": {
+            "terminal": "LAX-WILM",
+            "charge_code": "PRE"
+          },
+          "ok": true
+        },
+        {
+          "step": 9,
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "PRE",
+            "terminal": "LGB-LBCT"
+          },
+          "ok": true
+        },
+        {
+          "step": 10,
+          "name": "approve_invoice",
+          "args": {
+            "invoice_id": "INV-LGB-88311",
+            "note": "Reconciled detention (17.5 hours) and pre-pull against appointment APT-4502, gate note GN-1224-14, and terminal tariffs. All charges are correct.",
+            "approved_total_usd": 1937.5
+          },
+          "ok": true
+        }
+      ],
+      "input_tokens": 66196,
+      "output_tokens": 739,
+      "cost_usd": 0.021706,
+      "trace_id": "7fcf779f9d554fde93ea7bdaafe7847f"
+    }
+  ],
+  "totals": {
+    "steps": 11,
+    "tool_calls": 10,
+    "input_tokens": 66196,
+    "output_tokens": 739,
+    "cost_usd": 0.021706
+  },
+  "decision": {
+    "invoice_id": "INV-LGB-88311",
+    "decision": "approve",
+    "approved_total_usd": 1937.5,
+    "dispute_total_usd": 0.0,
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "invoice_usd": 1662.5,
+        "allowed_usd": 1662.5,
+        "reason": "reconciles with tariff"
+      },
+      {
+        "line": 2,
+        "code": "PRE",
+        "invoice_usd": 275.0,
+        "allowed_usd": 275.0,
+        "reason": "reconciles with tariff"
+      }
+    ],
+    "note": "Reconciled detention (17.5 hours) and pre-pull against appointment APT-4502, gate note GN-1224-14, and terminal tariffs. All charges are correct.",
+    "recorded_at": "2026-12-25T01:19:25+09:00"
+  }
+}

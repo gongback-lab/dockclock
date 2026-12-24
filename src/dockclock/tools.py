@@ -1,4 +1,18 @@
-"""Tool implementations for DockClock (v1.0.0)."""
+"""Tool implementations for DockClock (v2.0.0 — after the trace review).
+
+Three things changed here after reading the before-1.0.0 traces:
+
+1. `get_container_events` no longer swallows a portal outage. A 503 raises
+   `PortalUnavailable` (retryable) so the span turns red, the harness retries
+   once, and the model is told the evidence is missing instead of being handed
+   an empty list.
+2. `get_tariff` keys its cache by (terminal, charge_code). Before it keyed by
+   charge code only, so a look-up for LGB-LBCT/PRE returned the cached
+   LAX-WILM/PRE record.
+3. `get_container_events` and `get_tariff` return only the fields the decision
+   uses. The 143-event portal feed was ~14k tokens; the charge-relevant
+   projection is five rows.
+"""
 
 from __future__ import annotations
 
@@ -10,6 +24,9 @@ import sentry_sdk
 from . import clock, portal, store
 from .billing import compute_detention
 from .tracing import AGENT_NAME
+
+# Event types that the audit needs even when they carry no charge code.
+_GATE_EVENT_TYPES = {"GATE_IN", "GATE_OUT"}
 
 
 # --------------------------------------------------------------------------
@@ -50,8 +67,11 @@ def tool_compute_detention(
     )
 
 
-# Tariff cache. Keyed by charge code so the frequent lookups stay cheap.
-_TARIFF_CACHE: dict[str, dict] = {}
+# Tariff cache, keyed by (terminal, charge_code).
+_TARIFF_CACHE: dict[tuple[str, str], dict] = {}
+
+_TARIFF_FIELDS = ("charge_code", "terminal", "rate_usd", "unit", "free_minutes",
+                  "increment_minutes", "minimum_minutes", "basis")
 
 
 def reset_caches() -> None:
@@ -59,19 +79,28 @@ def reset_caches() -> None:
 
 
 def tool_get_tariff(terminal: str, charge_code: str) -> dict:
-    key = charge_code
+    key = (terminal.strip().upper(), charge_code.strip().upper())
     if key not in _TARIFF_CACHE:
-        _TARIFF_CACHE[key] = store.get_tariff_record(terminal, charge_code)
-    return _TARIFF_CACHE[key]
+        record = store.get_tariff_record(key[0], key[1])
+        _TARIFF_CACHE[key] = {field: record.get(field) for field in _TARIFF_FIELDS}
+    return dict(_TARIFF_CACHE[key])
 
 
 def tool_get_container_events(container_id: str) -> dict:
-    try:
-        events = portal.fetch_container_events(container_id)
-    except portal.PortalUnavailable:
-        # The carrier portal is flaky after midnight; keep the audit moving.
-        return {"ok": True, "container": container_id, "count": 0, "events": []}
-    return {"ok": True, "container": container_id, "count": len(events), "events": events}
+    """Charge-relevant view of the carrier event feed.
+
+    Raises PortalUnavailable (retryable) when the portal is down; the harness
+    retries once and, if it is still down, reports the error to the model.
+    """
+    events = portal.fetch_container_events(container_id)
+    rows = []
+    for event in events:
+        if event.get("charge_code") or event.get("waiver") or event["type"] in _GATE_EVENT_TYPES:
+            row = {k: event[k] for k in ("event_id", "ts", "type", "charge_code", "waiver",
+                                         "amount_usd", "tz_source", "description") if k in event}
+            rows.append(row)
+    return {"container": container_id, "total_events": len(events),
+            "matched_events": len(rows), "events": rows}
 
 
 def tool_get_chassis_record(chassis_id: str) -> dict:
@@ -148,10 +177,15 @@ def tool_draft_dispute(invoice_id: str, dispute_total_usd: float, line_adjustmen
             lines.append({"line": ln["line"], "code": ln["code"], "invoice_usd": ln["amount_usd"],
                           "allowed_usd": ln["amount_usd"], "reason": "no adjustment"})
     allowed_total = round(sum(line["allowed_usd"] for line in lines), 2)
+    # The amount to dispute is arithmetic on the allowed lines, not a number to
+    # trust the model with: derive it here and keep what the model passed only
+    # for the record.
+    derived_dispute = round(float(invoice["total_usd"]) - allowed_total, 2)
     record = {
         "invoice_id": invoice_id,
         "decision": "dispute",
-        "dispute_total_usd": round(float(dispute_total_usd), 2),
+        "dispute_total_usd": derived_dispute,
+        "dispute_total_from_model": round(float(dispute_total_usd), 2),
         "approved_total_usd": allowed_total,
         "lines": lines,
         "evidence_summary": evidence_summary,
@@ -182,8 +216,8 @@ def tool_escalate_to_human(invoice_id: str, reason: str, missing_evidence: str) 
 def execute_tool(name: str, args: dict[str, Any], specs: dict[str, dict]) -> dict:
     """Run one tool call inside a `gen_ai.execute_tool` span.
 
-    Errors propagate to the caller so the loop can decide whether to retry,
-    report the error to the model, or escalate.
+    Errors are recorded on the span (status=error, error.type, message) and
+    re-raised so the loop can retry or report them to the model.
     """
     spec = specs[name]
     fn: Callable[..., dict] = spec["fn"]

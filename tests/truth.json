@@ -1,0 +1,26 @@
+{
+  "INV-LAX-88213": {
+    "decision": "dispute",
+    "invoice_total": 2162.50,
+    "allowed_total": 327.50,
+    "dispute_total": 1835.00,
+    "lines": {"1": 142.50, "2": 0.00, "3": 185.00},
+    "note": "DET: 07:10 PST gate-out, 70 min overrun -> 1.5 h = $142.50. CHS: waived (EV-8842). PRE: LGB-LBCT flat $185."
+  },
+  "INV-LAX-88240": {
+    "decision": "approve",
+    "invoice_total": 280.00,
+    "allowed_total": 280.00,
+    "dispute_total": 0.00,
+    "lines": {"1": 95.00, "2": 185.00},
+    "note": "Clean control invoice. DET: 05:40 PST gate-out, 40 min overrun -> 1.0 h = $95. PRE: $185."
+  },
+  "INV-LGB-88311": {
+    "decision": "dispute",
+    "invoice_total": 1937.50,
+    "allowed_total": 280.00,
+    "dispute_total": 1657.50,
+    "lines": {"1": 95.00, "2": 185.00},
+    "note": "DET: 07:05 PST gate-out, 5 min overrun -> minimum 1.0 h = $95. PRE: LGB-LBCT flat $185."
+  }
+}

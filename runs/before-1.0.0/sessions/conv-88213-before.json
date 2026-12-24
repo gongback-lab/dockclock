@@ -1,0 +1,222 @@
+{
+  "conversation_id": "conv-88213-before",
+  "release": "before-1.0.0",
+  "invoice_id": "INV-LAX-88213",
+  "started_at": "2026-12-25T01:14:13+0900",
+  "turns": [
+    {
+      "turn_index": 1,
+      "text": "### Audit Summary: Invoice INV-LAX-88213\n\n* **Decision:** Approved\n* **Invoice Total:** $2,162.50\n* **Allowed Total:** $2,162.50\n* **Amount to Dispute:** $0.00 (Approved in full)\n\n---\n\n### Audit Reconciliation & Findings\n\n1. **Line 1 — Detention (DET): $1,757.50**\n   * **Gate-out:** Gate note `GN-1224-07` recorded gate-out at `2026-12-25 00:10` KST, which converts via `convert_to_pacific` to `2026-12-25T00:10:00-08:00`.\n   * **Appointment:** Appointment `APT-4471` set gate-open at `2026-12-24T04:00:00-08:00` with 120 minutes of free time.\n   * **Computation:** Elapsed time is 1,210 minutes minus 120 free minutes = 1,090 overrun minutes. Rounded up to the 30-minute billing increment gives 1,110 billable minutes (18.5 hours) at the $95.00/hr tariff rate, totaling **$1,757.50**. Verified via `compute_detention`.\n\n2. **Line 2 — Chassis Split (CHS): $130.00**\n   * Billed for 2 splits at $65.00 each. The container event feed (`get_container_events`) shows no waiver event (`waiver: true`), so the invoiced charge stands per the tariff.\n\n3. **Line 3 — Pre-pull (PRE): $275.00**\n   * Billed for 1 pre-pull at $275.00, matching the appointment terminal tariff rate.",
+      "steps": 15,
+      "tool_calls": [
+        "get_invoice",
+        "get_appointment",
+        "get_gate_note",
+        "convert_to_pacific",
+        "get_tariff",
+        "get_tariff",
+        "get_tariff",
+        "get_tariff",
+        "get_container_events",
+        "get_contract_rider",
+        "get_tariff",
+        "get_tariff",
+        "compute_detention",
+        "approve_invoice"
+      ],
+      "tool_log": [
+        {
+          "step": 1,
+          "name": "get_invoice",
+          "args": {
+            "invoice_id": "INV-LAX-88213"
+          },
+          "ok": true
+        },
+        {
+          "step": 2,
+          "name": "get_appointment",
+          "args": {
+            "appointment_id": "APT-4471"
+          },
+          "ok": true
+        },
+        {
+          "step": 3,
+          "name": "get_gate_note",
+          "args": {
+            "note_id": "GN-1224-07"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "name": "convert_to_pacific",
+          "args": {
+            "source_tz": "KST",
+            "local_time": "2026-12-25 00:10"
+          },
+          "ok": true
+        },
+        {
+          "step": 5,
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "DET",
+            "terminal": "LAX-WILM"
+          },
+          "ok": true
+        },
+        {
+          "step": 6,
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "DET",
+            "terminal": "LGB-LBCT"
+          },
+          "ok": true
+        },
+        {
+          "step": 7,
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "CHS",
+            "terminal": "LAX-WILM"
+          },
+          "ok": true
+        },
+        {
+          "step": 8,
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "CHS",
+            "terminal": "LGB-LBCT"
+          },
+          "ok": true
+        },
+        {
+          "step": 9,
+          "name": "get_container_events",
+          "args": {
+            "container_id": "PCFU4829137"
+          },
+          "ok": true
+        },
+        {
+          "step": 10,
+          "name": "get_contract_rider",
+          "args": {
+            "charge_code": "CHS"
+          },
+          "ok": true
+        },
+        {
+          "step": 11,
+          "name": "get_tariff",
+          "args": {
+            "terminal": "LAX-WILM",
+            "charge_code": "PRE"
+          },
+          "ok": true
+        },
+        {
+          "step": 12,
+          "name": "get_tariff",
+          "args": {
+            "terminal": "LGB-LBCT",
+            "charge_code": "PRE"
+          },
+          "ok": true
+        },
+        {
+          "step": 13,
+          "name": "compute_detention",
+          "args": {
+            "gate_open_pacific": "2026-12-24T04:00:00-08:00",
+            "free_minutes": 120,
+            "increment_minutes": 30,
+            "minimum_minutes": 60,
+            "gate_out_pacific": "2026-12-25T00:10:00-08:00",
+            "rate_usd": 95
+          },
+          "ok": true
+        },
+        {
+          "step": 14,
+          "name": "approve_invoice",
+          "args": {
+            "approved_total_usd": 2162.5,
+            "invoice_id": "INV-LAX-88213",
+            "note": "All three lines (Detention, Chassis split, Pre-pull) reconcile perfectly against appointment APT-4471, gate note GN-1224-07 (converted via KST), container event feed, and terminal tariffs."
+          },
+          "ok": true
+        }
+      ],
+      "input_tokens": 94333,
+      "output_tokens": 994,
+      "cost_usd": 0.030785,
+      "trace_id": "db066713a18d4a70bf17593ef20b53b9"
+    },
+    {
+      "turn_index": 2,
+      "text": "Please find invoice INV-LAX-88213 fully approved in the amount of $2,162.50 (3,175,631 KRW at the December 24, 2026 bank rate), as every line perfectly reconciles with our terminal tariffs, appointment records, and dock gate notes.",
+      "steps": 2,
+      "tool_calls": [
+        "convert_currency"
+      ],
+      "tool_log": [
+        {
+          "step": 1,
+          "name": "convert_currency",
+          "args": {
+            "amount_usd": 2162.5,
+            "date": "2026-12-24"
+          },
+          "ok": true
+        }
+      ],
+      "input_tokens": 15813,
+      "output_tokens": 110,
+      "cost_usd": 0.005019,
+      "trace_id": "db066713a18d4a70bf17593ef20b53b9"
+    }
+  ],
+  "totals": {
+    "steps": 17,
+    "tool_calls": 15,
+    "input_tokens": 110146,
+    "output_tokens": 1104,
+    "cost_usd": 0.035804
+  },
+  "decision": {
+    "invoice_id": "INV-LAX-88213",
+    "decision": "approve",
+    "approved_total_usd": 2162.5,
+    "dispute_total_usd": 0.0,
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "invoice_usd": 1757.5,
+        "allowed_usd": 1757.5,
+        "reason": "reconciles with tariff"
+      },
+      {
+        "line": 2,
+        "code": "CHS",
+        "invoice_usd": 130.0,
+        "allowed_usd": 130.0,
+        "reason": "reconciles with tariff"
+      },
+      {
+        "line": 3,
+        "code": "PRE",
+        "invoice_usd": 275.0,
+        "allowed_usd": 275.0,
+        "reason": "reconciles with tariff"
+      }
+    ],
+    "note": "All three lines (Detention, Chassis split, Pre-pull) reconcile perfectly against appointment APT-4471, gate note GN-1224-07 (converted via KST), container event feed, and terminal tariffs.",
+    "recorded_at": "2026-12-25T01:15:44+09:00"
+  }
+}

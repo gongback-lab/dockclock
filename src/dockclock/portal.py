@@ -16,6 +16,9 @@ from .config import FIXTURES
 class PortalUnavailable(RuntimeError):
     """The carrier portal could not serve the request (HTTP 5xx or timeout)."""
 
+    # The audit harness retries a tool once when the error says it is worth retrying.
+    retryable = True
+
 
 # Containers for which the first portal request of a run returns HTTP 503.
 _OUTAGE_ONCE = {"PCFU4829137": 1}
