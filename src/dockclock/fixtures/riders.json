@@ -1,0 +1,17 @@
+{
+  "CHS": {
+    "rider": "4.2",
+    "title": "Chassis split",
+    "text": "A chassis-split charge applies only when the consignee's crew performs the split. When the carrier performs the swap, the chassis-split fee is waived."
+  },
+  "DET": {
+    "rider": "4.1",
+    "title": "Detention clock",
+    "text": "Detention accrues from the appointment gate-open time, net of the free time, and is billed in 30-minute increments with a 60-minute minimum, in the terminal's billing timezone."
+  },
+  "PRE": {
+    "rider": "4.3",
+    "title": "Pre-pull",
+    "text": "Pre-pull is billed at the flat rate of the terminal where the move was executed (the appointment terminal)."
+  }
+}

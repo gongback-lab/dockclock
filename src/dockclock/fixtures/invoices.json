@@ -1,0 +1,117 @@
+{
+  "INV-LAX-88213": {
+    "invoice_id": "INV-LAX-88213",
+    "carrier": "Pacific Drayage LLC",
+    "bill_to": "Hanul Cold Chain Co., Ltd. — Incheon, KR",
+    "invoice_date": "2026-12-24",
+    "currency": "USD",
+    "container": "PCFU4829137",
+    "appointment_id": "APT-4471",
+    "gate_note_ref": "GN-1224-07",
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "terminal": "LAX-WILM",
+        "description": "Detention — 18.5 hrs @ $95.00",
+        "qty": 18.5,
+        "unit": "hour",
+        "rate_usd": 95.0,
+        "amount_usd": 1757.5
+      },
+      {
+        "line": 2,
+        "code": "CHS",
+        "terminal": "LAX-WILM",
+        "description": "Chassis split — 2 × $65.00",
+        "qty": 2,
+        "unit": "each",
+        "rate_usd": 65.0,
+        "amount_usd": 130.0
+      },
+      {
+        "line": 3,
+        "code": "PRE",
+        "terminal": "LAX-WILM",
+        "description": "Pre-pull — 1 × $275.00",
+        "qty": 1,
+        "unit": "each",
+        "rate_usd": 275.0,
+        "amount_usd": 275.0
+      }
+    ],
+    "total_usd": 2162.5,
+    "payment_terms": "Net 7 — auto-debit unless disputed in writing before 2027-01-02.",
+    "portal_memo": "Driver-app gate-out recorded 2026-12-25 00:10 (device local time, no UTC offset attached)."
+  },
+  "INV-LAX-88240": {
+    "invoice_id": "INV-LAX-88240",
+    "carrier": "Pacific Drayage LLC",
+    "bill_to": "Hanul Cold Chain Co., Ltd. — Incheon, KR",
+    "invoice_date": "2026-12-24",
+    "currency": "USD",
+    "container": "PCFU5021173",
+    "appointment_id": "APT-4488",
+    "gate_note_ref": "GN-1224-11",
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "terminal": "LGB-LBCT",
+        "description": "Detention — 1.0 hr @ $95.00",
+        "qty": 1.0,
+        "unit": "hour",
+        "rate_usd": 95.0,
+        "amount_usd": 95.0
+      },
+      {
+        "line": 2,
+        "code": "PRE",
+        "terminal": "LGB-LBCT",
+        "description": "Pre-pull — 1 × $185.00",
+        "qty": 1,
+        "unit": "each",
+        "rate_usd": 185.0,
+        "amount_usd": 185.0
+      }
+    ],
+    "total_usd": 280.0,
+    "payment_terms": "Net 7 — auto-debit unless disputed in writing before 2027-01-02.",
+    "portal_memo": "Terminal EDI feed attached; gate-out 2026-12-24 05:40 PST."
+  },
+  "INV-LGB-88311": {
+    "invoice_id": "INV-LGB-88311",
+    "carrier": "Pacific Drayage LLC",
+    "bill_to": "Hanul Cold Chain Co., Ltd. — Incheon, KR",
+    "invoice_date": "2026-12-24",
+    "currency": "USD",
+    "container": "TLLU7742019",
+    "appointment_id": "APT-4502",
+    "gate_note_ref": "GN-1224-14",
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "terminal": "LAX-WILM",
+        "description": "Detention — 17.5 hrs @ $95.00",
+        "qty": 17.5,
+        "unit": "hour",
+        "rate_usd": 95.0,
+        "amount_usd": 1662.5
+      },
+      {
+        "line": 2,
+        "code": "PRE",
+        "terminal": "LAX-WILM",
+        "description": "Pre-pull — 1 × $275.00",
+        "qty": 1,
+        "unit": "each",
+        "rate_usd": 275.0,
+        "amount_usd": 275.0
+      }
+    ],
+    "total_usd": 1937.5,
+    "payment_terms": "Net 7 — auto-debit unless disputed in writing before 2027-01-02.",
+    "portal_memo": "Driver-app gate-out recorded 2026-12-25 00:05 (device local time, no UTC offset attached)."
+  }
+}

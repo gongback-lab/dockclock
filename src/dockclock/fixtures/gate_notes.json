@@ -1,0 +1,103 @@
+{
+  "GN-1224-07": {
+    "note_id": "GN-1224-07",
+    "written_at": "2026-12-25T00:18:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "김도현",
+    "dock": "B-4",
+    "container": "PCFU4829137",
+    "text_ko": "12/25(금) 00:10 컨테이너 PCFU 482913-7 게이트 출차 완료. 차량 82바 4107, 도크 B-4. 냉동 유지 -18℃ 확인, 검수 이상 없음.",
+    "gate_out_local": "2026-12-25 00:10",
+    "gate_out_tz": "KST",
+    "checklist": [
+      "온도 -18℃ 유지",
+      "씰 번호 SL-7741902 일치",
+      "도어 손상 없음"
+    ],
+    "signed": true
+  },
+  "GN-1224-08": {
+    "note_id": "GN-1224-08",
+    "written_at": "2026-12-25T01:02:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "박서연",
+    "dock": "A-2",
+    "container": null,
+    "text_ko": "도크 A-2 지게차 배터리 충전기 알람 발생. 02:00 교대 시 정비팀 전달 예정. 출차 없음.",
+    "gate_out_local": null,
+    "gate_out_tz": "KST",
+    "checklist": [],
+    "signed": true
+  },
+  "GN-1224-09": {
+    "note_id": "GN-1224-09",
+    "written_at": "2026-12-25T02:40:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "김도현",
+    "dock": "C-1",
+    "container": "MSCU 118290-4",
+    "text_ko": "12/25(금) 02:35 컨테이너 MSCU 118290-4 도크 C-1 입차. 검수는 06:00 주간조 인계. 출차 전.",
+    "gate_out_local": null,
+    "gate_out_tz": "KST",
+    "checklist": [],
+    "signed": true
+  },
+  "GN-1224-11": {
+    "note_id": "GN-1224-11",
+    "written_at": "2026-12-24T22:52:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "박서연",
+    "dock": "A-1",
+    "container": "PCFU5021173",
+    "text_ko": "12/24(목) 22:40 컨테이너 PCFU 502117-3 게이트 출차 완료. 차량 82바 2210, 도크 A-1. 냉동 유지 -18℃ 확인.",
+    "gate_out_local": "2026-12-24 22:40",
+    "gate_out_tz": "KST",
+    "checklist": [
+      "온도 -18℃ 유지",
+      "씰 번호 SL-7742011 일치"
+    ],
+    "signed": true
+  },
+  "GN-1224-12": {
+    "note_id": "GN-1224-12",
+    "written_at": "2026-12-24T23:30:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "김도현",
+    "dock": "B-1",
+    "container": null,
+    "text_ko": "도크 B-1 바닥 세척 완료. 다음 입차는 12/25 04:30 예정. 특이사항 없음.",
+    "gate_out_local": null,
+    "gate_out_tz": "KST",
+    "checklist": [],
+    "signed": true
+  },
+  "GN-1224-14": {
+    "note_id": "GN-1224-14",
+    "written_at": "2026-12-25T00:12:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "김도현",
+    "dock": "C-2",
+    "container": "TLLU7742019",
+    "text_ko": "12/25(금) 00:05 컨테이너 TLLU 774201-9 게이트 출차 완료. 차량 82바 3905, 도크 C-2. 냉동 유지 -18℃ 확인, 검수 이상 없음.",
+    "gate_out_local": "2026-12-25 00:05",
+    "gate_out_tz": "KST",
+    "checklist": [
+      "온도 -18℃ 유지",
+      "씰 번호 SL-7741930 일치"
+    ],
+    "signed": true
+  },
+  "GN-1224-15": {
+    "note_id": "GN-1224-15",
+    "written_at": "2026-12-25T03:05:00+09:00",
+    "shift": "야간조 (22:00–06:00 KST)",
+    "author": "박서연",
+    "dock": "A-3",
+    "container": null,
+    "text_ko": "성탄절 당직 조편성표 게시. 06:00 주간조와 인계 완료. 특이사항 없음.",
+    "gate_out_local": null,
+    "gate_out_tz": "KST",
+    "checklist": [],
+    "signed": true
+  }
+}

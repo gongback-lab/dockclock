@@ -1,0 +1,78 @@
+{
+  "LGB-LBCT": {
+    "DET": {
+      "charge_code": "DET",
+      "label": "Container detention",
+      "rate_usd": 95.0,
+      "unit": "hour",
+      "free_minutes": 120,
+      "increment_minutes": 30,
+      "minimum_minutes": 60,
+      "billing_timezone": "America/Los_Angeles",
+      "basis": "Gate-out from consignee facility minus appointment gate-open, net of free time.",
+      "terminal": "LGB-LBCT"
+    },
+    "PRE": {
+      "charge_code": "PRE",
+      "label": "Pre-pull",
+      "terminal": "LGB-LBCT",
+      "rate_usd": 185.0,
+      "unit": "each",
+      "free_minutes": 0,
+      "increment_minutes": 0,
+      "minimum_minutes": 0,
+      "billing_timezone": "America/Los_Angeles",
+      "basis": "Flat move from terminal stack to pre-pull yard."
+    },
+    "CHS": {
+      "charge_code": "CHS",
+      "label": "Chassis split",
+      "terminal": "LGB-LBCT",
+      "rate_usd": 65.0,
+      "unit": "each",
+      "free_minutes": 0,
+      "increment_minutes": 0,
+      "minimum_minutes": 0,
+      "billing_timezone": "America/Los_Angeles",
+      "basis": "Per chassis split. Waived when the carrier performs the swap (contract rider 4.2)."
+    }
+  },
+  "LAX-WILM": {
+    "DET": {
+      "charge_code": "DET",
+      "label": "Container detention",
+      "rate_usd": 95.0,
+      "unit": "hour",
+      "free_minutes": 120,
+      "increment_minutes": 30,
+      "minimum_minutes": 60,
+      "billing_timezone": "America/Los_Angeles",
+      "basis": "Gate-out from consignee facility minus appointment gate-open, net of free time.",
+      "terminal": "LAX-WILM"
+    },
+    "PRE": {
+      "charge_code": "PRE",
+      "label": "Pre-pull",
+      "terminal": "LAX-WILM",
+      "rate_usd": 275.0,
+      "unit": "each",
+      "free_minutes": 0,
+      "increment_minutes": 0,
+      "minimum_minutes": 0,
+      "billing_timezone": "America/Los_Angeles",
+      "basis": "Flat move from terminal stack to pre-pull yard (Wilson Terminal only)."
+    },
+    "CHS": {
+      "charge_code": "CHS",
+      "label": "Chassis split",
+      "terminal": "LAX-WILM",
+      "rate_usd": 65.0,
+      "unit": "each",
+      "free_minutes": 0,
+      "increment_minutes": 0,
+      "minimum_minutes": 0,
+      "billing_timezone": "America/Los_Angeles",
+      "basis": "Per chassis split. Waived when the carrier performs the swap (contract rider 4.2)."
+    }
+  }
+}

@@ -1,0 +1,3099 @@
+{
+  "containers": {
+    "PCFU4829137": [
+      {
+        "event_id": "EV-G0000",
+        "ts": "2026-12-22T06:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.2135,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 0,
+        "heading_deg": 0,
+        "odometer_mi": 142300,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T06:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0001",
+        "ts": "2026-12-22T06:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74206,
+          "lng": -118.2135,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 7,
+        "heading_deg": 37,
+        "odometer_mi": 142303,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T06:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0002",
+        "ts": "2026-12-22T07:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74211,
+          "lng": -118.21351,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 14,
+        "heading_deg": 74,
+        "odometer_mi": 142306,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T07:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0003",
+        "ts": "2026-12-22T07:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74217,
+          "lng": -118.21353,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 21,
+        "heading_deg": 111,
+        "odometer_mi": 142309,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T07:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0004",
+        "ts": "2026-12-22T08:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74222,
+          "lng": -118.21355,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 28,
+        "heading_deg": 148,
+        "odometer_mi": 142312,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T08:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0005",
+        "ts": "2026-12-22T08:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74226,
+          "lng": -118.21358,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 35,
+        "heading_deg": 185,
+        "odometer_mi": 142315,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T08:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0006",
+        "ts": "2026-12-22T09:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.21361,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 42,
+        "heading_deg": 222,
+        "odometer_mi": 142318,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T09:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0007",
+        "ts": "2026-12-22T09:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74234,
+          "lng": -118.21364,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 49,
+        "heading_deg": 259,
+        "odometer_mi": 142321,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T09:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0008",
+        "ts": "2026-12-22T10:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74236,
+          "lng": -118.21368,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 56,
+        "heading_deg": 296,
+        "odometer_mi": 142324,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T10:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0009",
+        "ts": "2026-12-22T10:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74238,
+          "lng": -118.21373,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 5,
+        "heading_deg": 333,
+        "odometer_mi": 142327,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T10:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0010",
+        "ts": "2026-12-22T11:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7424,
+          "lng": -118.21378,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 12,
+        "heading_deg": 10,
+        "odometer_mi": 142330,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T11:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0011",
+        "ts": "2026-12-22T11:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7424,
+          "lng": -118.21383,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 19,
+        "heading_deg": 47,
+        "odometer_mi": 142333,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T11:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0012",
+        "ts": "2026-12-22T12:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7424,
+          "lng": -118.21388,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 26,
+        "heading_deg": 84,
+        "odometer_mi": 142336,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T12:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0013",
+        "ts": "2026-12-22T12:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74238,
+          "lng": -118.21394,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 33,
+        "heading_deg": 121,
+        "odometer_mi": 142339,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T12:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0014",
+        "ts": "2026-12-22T13:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74236,
+          "lng": -118.21399,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 40,
+        "heading_deg": 158,
+        "odometer_mi": 142342,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T13:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0015",
+        "ts": "2026-12-22T13:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74234,
+          "lng": -118.21405,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 47,
+        "heading_deg": 195,
+        "odometer_mi": 142345,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T13:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0016",
+        "ts": "2026-12-22T14:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2141,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 54,
+        "heading_deg": 232,
+        "odometer_mi": 142348,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T14:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0017",
+        "ts": "2026-12-22T14:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74226,
+          "lng": -118.21416,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 3,
+        "heading_deg": 269,
+        "odometer_mi": 142351,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T14:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0018",
+        "ts": "2026-12-22T15:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74222,
+          "lng": -118.21421,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 10,
+        "heading_deg": 306,
+        "odometer_mi": 142354,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T15:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0019",
+        "ts": "2026-12-22T15:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74217,
+          "lng": -118.21426,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 17,
+        "heading_deg": 343,
+        "odometer_mi": 142357,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T15:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0020",
+        "ts": "2026-12-22T16:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74211,
+          "lng": -118.2143,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 24,
+        "heading_deg": 20,
+        "odometer_mi": 142360,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T16:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0021",
+        "ts": "2026-12-22T16:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74206,
+          "lng": -118.21435,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 31,
+        "heading_deg": 57,
+        "odometer_mi": 142363,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T16:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0022",
+        "ts": "2026-12-22T17:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.21438,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 38,
+        "heading_deg": 94,
+        "odometer_mi": 142366,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T17:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0023",
+        "ts": "2026-12-22T17:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74194,
+          "lng": -118.21442,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 45,
+        "heading_deg": 131,
+        "odometer_mi": 142369,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T17:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0024",
+        "ts": "2026-12-22T18:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74189,
+          "lng": -118.21444,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 52,
+        "heading_deg": 168,
+        "odometer_mi": 142372,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T18:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0025",
+        "ts": "2026-12-22T18:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74183,
+          "lng": -118.21447,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 1,
+        "heading_deg": 205,
+        "odometer_mi": 142375,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T18:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0026",
+        "ts": "2026-12-22T19:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74178,
+          "lng": -118.21448,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 8,
+        "heading_deg": 242,
+        "odometer_mi": 142378,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T19:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0027",
+        "ts": "2026-12-22T19:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74174,
+          "lng": -118.21449,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 15,
+        "heading_deg": 279,
+        "odometer_mi": 142381,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T19:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0028",
+        "ts": "2026-12-22T20:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7417,
+          "lng": -118.2145,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 22,
+        "heading_deg": 316,
+        "odometer_mi": 142384,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T20:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0029",
+        "ts": "2026-12-22T20:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74166,
+          "lng": -118.2145,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 29,
+        "heading_deg": 353,
+        "odometer_mi": 142387,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T20:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0030",
+        "ts": "2026-12-22T21:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74164,
+          "lng": -118.21449,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 36,
+        "heading_deg": 30,
+        "odometer_mi": 142390,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T21:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0031",
+        "ts": "2026-12-22T21:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74162,
+          "lng": -118.21448,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 43,
+        "heading_deg": 67,
+        "odometer_mi": 142393,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T21:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0032",
+        "ts": "2026-12-22T22:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7416,
+          "lng": -118.21446,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 50,
+        "heading_deg": 104,
+        "odometer_mi": 142396,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T22:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0033",
+        "ts": "2026-12-22T22:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7416,
+          "lng": -118.21443,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 57,
+        "heading_deg": 141,
+        "odometer_mi": 142399,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T22:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0034",
+        "ts": "2026-12-22T23:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7416,
+          "lng": -118.2144,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 6,
+        "heading_deg": 178,
+        "odometer_mi": 142402,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T23:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0035",
+        "ts": "2026-12-22T23:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74162,
+          "lng": -118.21437,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 13,
+        "heading_deg": 215,
+        "odometer_mi": 142405,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T23:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0036",
+        "ts": "2026-12-23T00:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74164,
+          "lng": -118.21433,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 20,
+        "heading_deg": 252,
+        "odometer_mi": 142408,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T00:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0037",
+        "ts": "2026-12-23T00:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74166,
+          "lng": -118.21428,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 27,
+        "heading_deg": 289,
+        "odometer_mi": 142411,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T00:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0038",
+        "ts": "2026-12-23T01:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7417,
+          "lng": -118.21424,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 34,
+        "heading_deg": 326,
+        "odometer_mi": 142414,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T01:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0039",
+        "ts": "2026-12-23T01:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74174,
+          "lng": -118.21419,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 41,
+        "heading_deg": 3,
+        "odometer_mi": 142417,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T01:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0040",
+        "ts": "2026-12-23T02:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74178,
+          "lng": -118.21413,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 48,
+        "heading_deg": 40,
+        "odometer_mi": 142420,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T02:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0041",
+        "ts": "2026-12-23T02:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74183,
+          "lng": -118.21408,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 55,
+        "heading_deg": 77,
+        "odometer_mi": 142423,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T02:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0042",
+        "ts": "2026-12-23T03:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74189,
+          "lng": -118.21402,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 4,
+        "heading_deg": 114,
+        "odometer_mi": 142426,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T03:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0043",
+        "ts": "2026-12-23T03:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74194,
+          "lng": -118.21397,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 11,
+        "heading_deg": 151,
+        "odometer_mi": 142429,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T03:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0044",
+        "ts": "2026-12-23T04:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.21391,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 18,
+        "heading_deg": 188,
+        "odometer_mi": 142432,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T04:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0045",
+        "ts": "2026-12-23T04:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74206,
+          "lng": -118.21386,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 25,
+        "heading_deg": 225,
+        "odometer_mi": 142435,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T04:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0046",
+        "ts": "2026-12-23T05:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74211,
+          "lng": -118.21381,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 32,
+        "heading_deg": 262,
+        "odometer_mi": 142438,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T05:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0047",
+        "ts": "2026-12-23T05:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74217,
+          "lng": -118.21376,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 39,
+        "heading_deg": 299,
+        "odometer_mi": 142441,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T05:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0048",
+        "ts": "2026-12-23T06:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74222,
+          "lng": -118.21371,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 46,
+        "heading_deg": 336,
+        "odometer_mi": 142444,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T06:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0049",
+        "ts": "2026-12-23T06:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74226,
+          "lng": -118.21367,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 53,
+        "heading_deg": 13,
+        "odometer_mi": 142447,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T06:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0050",
+        "ts": "2026-12-23T07:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.21363,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 2,
+        "heading_deg": 50,
+        "odometer_mi": 142450,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T07:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0051",
+        "ts": "2026-12-23T07:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74234,
+          "lng": -118.21359,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 9,
+        "heading_deg": 87,
+        "odometer_mi": 142453,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T07:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0052",
+        "ts": "2026-12-23T08:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74236,
+          "lng": -118.21356,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 16,
+        "heading_deg": 124,
+        "odometer_mi": 142456,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T08:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0053",
+        "ts": "2026-12-23T08:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74238,
+          "lng": -118.21354,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 23,
+        "heading_deg": 161,
+        "odometer_mi": 142459,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T08:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0054",
+        "ts": "2026-12-23T09:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7424,
+          "lng": -118.21352,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 30,
+        "heading_deg": 198,
+        "odometer_mi": 142462,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T09:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0055",
+        "ts": "2026-12-23T09:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7424,
+          "lng": -118.21351,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 37,
+        "heading_deg": 235,
+        "odometer_mi": 142465,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T09:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0056",
+        "ts": "2026-12-23T10:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7424,
+          "lng": -118.2135,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 44,
+        "heading_deg": 272,
+        "odometer_mi": 142468,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T10:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0057",
+        "ts": "2026-12-23T10:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74238,
+          "lng": -118.2135,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 51,
+        "heading_deg": 309,
+        "odometer_mi": 142471,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T10:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0058",
+        "ts": "2026-12-23T11:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74236,
+          "lng": -118.21351,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 0,
+        "heading_deg": 346,
+        "odometer_mi": 142474,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T11:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0059",
+        "ts": "2026-12-23T11:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74234,
+          "lng": -118.21352,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 7,
+        "heading_deg": 23,
+        "odometer_mi": 142477,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T11:30:04-08:00"
+      },
+      {
+        "event_id": "EV-G0060",
+        "ts": "2026-12-23T12:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.21354,
+          "accuracy_m": 8,
+          "geofence": "I-710_NORTH"
+        },
+        "speed_mph": 14,
+        "heading_deg": 60,
+        "odometer_mi": 142480,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T12:00:04-08:00"
+      },
+      {
+        "event_id": "EV-G0061",
+        "ts": "2026-12-23T12:30:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.74226,
+          "lng": -118.21356,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 21,
+        "heading_deg": 97,
+        "odometer_mi": 142483,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T12:30:04-08:00"
+      },
+      {
+        "event_id": "EV-T0000",
+        "ts": "2026-12-22T07:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.6,
+          "return_c": -17.0,
+          "ambient_c": 11.0,
+          "door_open": false,
+          "defrost_cycle": true
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T07:00:06-08:00"
+      },
+      {
+        "event_id": "EV-T0001",
+        "ts": "2026-12-22T07:42:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.0,
+          "ambient_c": 11.2,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T07:42:06-08:00"
+      },
+      {
+        "event_id": "EV-T0002",
+        "ts": "2026-12-22T08:24:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.0,
+          "ambient_c": 11.4,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T08:24:06-08:00"
+      },
+      {
+        "event_id": "EV-T0003",
+        "ts": "2026-12-22T09:06:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.1,
+          "ambient_c": 11.5,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T09:06:06-08:00"
+      },
+      {
+        "event_id": "EV-T0004",
+        "ts": "2026-12-22T09:48:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.1,
+          "ambient_c": 11.7,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T09:48:06-08:00"
+      },
+      {
+        "event_id": "EV-T0005",
+        "ts": "2026-12-22T10:30:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.2,
+          "ambient_c": 11.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T10:30:06-08:00"
+      },
+      {
+        "event_id": "EV-T0006",
+        "ts": "2026-12-22T11:12:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.3,
+          "ambient_c": 12.0,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T11:12:06-08:00"
+      },
+      {
+        "event_id": "EV-T0007",
+        "ts": "2026-12-22T11:54:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.3,
+          "ambient_c": 12.2,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T11:54:06-08:00"
+      },
+      {
+        "event_id": "EV-T0008",
+        "ts": "2026-12-22T12:36:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.4,
+          "ambient_c": 12.3,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T12:36:06-08:00"
+      },
+      {
+        "event_id": "EV-T0009",
+        "ts": "2026-12-22T13:18:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.5,
+          "ambient_c": 12.5,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T13:18:06-08:00"
+      },
+      {
+        "event_id": "EV-T0010",
+        "ts": "2026-12-22T14:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.6,
+          "ambient_c": 12.6,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T14:00:06-08:00"
+      },
+      {
+        "event_id": "EV-T0011",
+        "ts": "2026-12-22T14:42:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.6,
+          "ambient_c": 12.7,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T14:42:06-08:00"
+      },
+      {
+        "event_id": "EV-T0012",
+        "ts": "2026-12-22T15:24:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.6,
+          "return_c": -17.7,
+          "ambient_c": 12.8,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T15:24:06-08:00"
+      },
+      {
+        "event_id": "EV-T0013",
+        "ts": "2026-12-22T16:06:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.6,
+          "return_c": -17.7,
+          "ambient_c": 12.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T16:06:06-08:00"
+      },
+      {
+        "event_id": "EV-T0014",
+        "ts": "2026-12-22T16:48:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.7,
+          "return_c": -17.8,
+          "ambient_c": 12.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T16:48:06-08:00"
+      },
+      {
+        "event_id": "EV-T0015",
+        "ts": "2026-12-22T17:30:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.8,
+          "return_c": -17.8,
+          "ambient_c": 13.0,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T17:30:06-08:00"
+      },
+      {
+        "event_id": "EV-T0016",
+        "ts": "2026-12-22T18:12:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.8,
+          "return_c": -17.8,
+          "ambient_c": 13.0,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T18:12:06-08:00"
+      },
+      {
+        "event_id": "EV-T0017",
+        "ts": "2026-12-22T18:54:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.8,
+          "ambient_c": 13.0,
+          "door_open": false,
+          "defrost_cycle": true
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T18:54:06-08:00"
+      },
+      {
+        "event_id": "EV-T0018",
+        "ts": "2026-12-22T19:36:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.8,
+          "ambient_c": 13.0,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T19:36:06-08:00"
+      },
+      {
+        "event_id": "EV-T0019",
+        "ts": "2026-12-22T20:18:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.7,
+          "ambient_c": 13.0,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T20:18:06-08:00"
+      },
+      {
+        "event_id": "EV-T0020",
+        "ts": "2026-12-22T21:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.7,
+          "ambient_c": 12.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T21:00:06-08:00"
+      },
+      {
+        "event_id": "EV-T0021",
+        "ts": "2026-12-22T21:42:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.6,
+          "ambient_c": 12.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T21:42:06-08:00"
+      },
+      {
+        "event_id": "EV-T0022",
+        "ts": "2026-12-22T22:24:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.8,
+          "return_c": -17.5,
+          "ambient_c": 12.8,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T22:24:06-08:00"
+      },
+      {
+        "event_id": "EV-T0023",
+        "ts": "2026-12-22T23:06:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.8,
+          "return_c": -17.4,
+          "ambient_c": 12.7,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T23:06:06-08:00"
+      },
+      {
+        "event_id": "EV-T0024",
+        "ts": "2026-12-22T23:48:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.7,
+          "return_c": -17.4,
+          "ambient_c": 12.6,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-22T23:48:06-08:00"
+      },
+      {
+        "event_id": "EV-T0025",
+        "ts": "2026-12-23T00:30:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.6,
+          "return_c": -17.3,
+          "ambient_c": 12.5,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T00:30:06-08:00"
+      },
+      {
+        "event_id": "EV-T0026",
+        "ts": "2026-12-23T01:12:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.2,
+          "ambient_c": 12.4,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T01:12:06-08:00"
+      },
+      {
+        "event_id": "EV-T0027",
+        "ts": "2026-12-23T01:54:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.1,
+          "ambient_c": 12.3,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T01:54:06-08:00"
+      },
+      {
+        "event_id": "EV-T0028",
+        "ts": "2026-12-23T02:36:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.1,
+          "ambient_c": 12.1,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T02:36:06-08:00"
+      },
+      {
+        "event_id": "EV-T0029",
+        "ts": "2026-12-23T03:18:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.0,
+          "ambient_c": 12.0,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T03:18:06-08:00"
+      },
+      {
+        "event_id": "EV-T0030",
+        "ts": "2026-12-23T04:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.0,
+          "ambient_c": 11.8,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T04:00:06-08:00"
+      },
+      {
+        "event_id": "EV-T0031",
+        "ts": "2026-12-23T04:42:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.0,
+          "ambient_c": 11.6,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T04:42:06-08:00"
+      },
+      {
+        "event_id": "EV-T0032",
+        "ts": "2026-12-23T05:24:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.0,
+          "ambient_c": 11.5,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T05:24:06-08:00"
+      },
+      {
+        "event_id": "EV-T0033",
+        "ts": "2026-12-23T06:06:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.0,
+          "ambient_c": 11.3,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T06:06:06-08:00"
+      },
+      {
+        "event_id": "EV-T0034",
+        "ts": "2026-12-23T06:48:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.1,
+          "ambient_c": 11.1,
+          "door_open": false,
+          "defrost_cycle": true
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T06:48:06-08:00"
+      },
+      {
+        "event_id": "EV-T0035",
+        "ts": "2026-12-23T07:30:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.1,
+          "ambient_c": 10.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T07:30:06-08:00"
+      },
+      {
+        "event_id": "EV-T0036",
+        "ts": "2026-12-23T08:12:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.2,
+          "ambient_c": 10.7,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T08:12:06-08:00"
+      },
+      {
+        "event_id": "EV-T0037",
+        "ts": "2026-12-23T08:54:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.2,
+          "ambient_c": 10.6,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T08:54:06-08:00"
+      },
+      {
+        "event_id": "EV-T0038",
+        "ts": "2026-12-23T09:36:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.6,
+          "return_c": -17.3,
+          "ambient_c": 10.4,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T09:36:06-08:00"
+      },
+      {
+        "event_id": "EV-T0039",
+        "ts": "2026-12-23T10:18:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.7,
+          "return_c": -17.4,
+          "ambient_c": 10.2,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T10:18:06-08:00"
+      },
+      {
+        "event_id": "EV-T0040",
+        "ts": "2026-12-23T11:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.8,
+          "return_c": -17.5,
+          "ambient_c": 10.1,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T11:00:06-08:00"
+      },
+      {
+        "event_id": "EV-T0041",
+        "ts": "2026-12-23T11:42:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.8,
+          "return_c": -17.5,
+          "ambient_c": 9.9,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T11:42:06-08:00"
+      },
+      {
+        "event_id": "EV-T0042",
+        "ts": "2026-12-23T12:24:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.6,
+          "ambient_c": 9.7,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T12:24:06-08:00"
+      },
+      {
+        "event_id": "EV-T0043",
+        "ts": "2026-12-23T13:06:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-4829137",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.9,
+          "return_c": -17.7,
+          "ambient_c": 9.6,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-23T13:06:06-08:00"
+      },
+      {
+        "event_id": "EV-D0000",
+        "ts": "2026-12-22T09:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "BILL_OF_LADING uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "BILL_OF_LADING",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 180
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-22T09:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0001",
+        "ts": "2026-12-22T13:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "ARRIVAL_NOTICE uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "ARRIVAL_NOTICE",
+          "pages": 2,
+          "format": "pdf",
+          "size_kb": 191
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-22T13:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0002",
+        "ts": "2026-12-22T17:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "CUSTOMS_RELEASE uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "CUSTOMS_RELEASE",
+          "pages": 3,
+          "format": "pdf",
+          "size_kb": 202
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-22T17:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0003",
+        "ts": "2026-12-22T21:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "DELIVERY_ORDER uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "DELIVERY_ORDER",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 213
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-22T21:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0004",
+        "ts": "2026-12-23T01:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "APPOINTMENT_CONFIRM uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "APPOINTMENT_CONFIRM",
+          "pages": 2,
+          "format": "pdf",
+          "size_kb": 224
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-23T01:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0005",
+        "ts": "2026-12-23T05:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "SEAL_PHOTO uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "SEAL_PHOTO",
+          "pages": 3,
+          "format": "pdf",
+          "size_kb": 235
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-23T05:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0006",
+        "ts": "2026-12-23T09:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "WEIGHT_TICKET uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "WEIGHT_TICKET",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 246
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-23T09:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0007",
+        "ts": "2026-12-23T13:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "POD_DRAFT uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "POD_DRAFT",
+          "pages": 2,
+          "format": "pdf",
+          "size_kb": 257
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-23T13:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0008",
+        "ts": "2026-12-23T17:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "TERMINAL_RECEIPT uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "TERMINAL_RECEIPT",
+          "pages": 3,
+          "format": "pdf",
+          "size_kb": 268
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-23T17:00:09-08:00"
+      },
+      {
+        "event_id": "EV-D0009",
+        "ts": "2026-12-23T21:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "EMPTY_RETURN_NOTICE uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "EMPTY_RETURN_NOTICE",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 279
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-23T21:00:09-08:00"
+      },
+      {
+        "event_id": "EV-M0000",
+        "ts": "2026-12-22T11:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Stack relocation — LBCT Pier E",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T11:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0001",
+        "ts": "2026-12-22T15:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Yard shift within LBCT",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T15:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0002",
+        "ts": "2026-12-22T19:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Stack relocation — LBCT Pier E",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T19:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0003",
+        "ts": "2026-12-22T23:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Yard shift within LBCT",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-22T23:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0004",
+        "ts": "2026-12-23T03:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Stack relocation — LBCT Pier E",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T03:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0005",
+        "ts": "2026-12-23T07:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Yard shift within LBCT",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T07:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0006",
+        "ts": "2026-12-23T11:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Stack relocation — LBCT Pier E",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T11:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-M0007",
+        "ts": "2026-12-23T15:00:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Yard shift within LBCT",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-23T15:00:05-08:00",
+        "notes": "no customer action required"
+      },
+      {
+        "event_id": "EV-C0000",
+        "ts": "2026-12-22T13:00:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9100 assigned to tractor 82BA4107",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9100",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2128,
+          "geofence": "LBCT_YARD",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-22T13:00:03-08:00"
+      },
+      {
+        "event_id": "EV-C0001",
+        "ts": "2026-12-22T21:00:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9101 assigned to tractor 82BA4107",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9101",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2128,
+          "geofence": "LBCT_YARD",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-22T21:00:03-08:00"
+      },
+      {
+        "event_id": "EV-C0002",
+        "ts": "2026-12-23T05:00:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9102 assigned to tractor 82BA4107",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9102",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2128,
+          "geofence": "LBCT_YARD",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-23T05:00:03-08:00"
+      },
+      {
+        "event_id": "EV-C0003",
+        "ts": "2026-12-23T13:00:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9103 assigned to tractor 82BA4107",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9103",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2128,
+          "geofence": "LBCT_YARD",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-23T13:00:03-08:00"
+      },
+      {
+        "event_id": "EV-8830",
+        "ts": "2026-12-23T22:05:00-08:00",
+        "type": "CHASSIS_SPLIT_REQUEST",
+        "description": "Chassis split requested by dispatcher (2 chassis, 2 moves)",
+        "source": "dispatch_console",
+        "charge_code": "CHS",
+        "waiver": false,
+        "amount_usd": 130.0,
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-23T22:05:04-08:00"
+      },
+      {
+        "event_id": "EV-8832",
+        "ts": "2026-12-24T03:58:41-08:00",
+        "type": "GATE_IN",
+        "description": "Gate in at Hanul Cold Chain — dock B-4 (Incheon)",
+        "source": "gate_scanner",
+        "location": {
+          "lat": 37.4581,
+          "lng": 126.6842,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 5
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T03:58:44-08:00"
+      },
+      {
+        "event_id": "EV-8833",
+        "ts": "2026-12-24T04:01:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9104 assigned to tractor 82BA4107",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9104",
+        "device_id": "TRK-82BA-4107",
+        "location": {
+          "lat": 37.458,
+          "lng": 126.6841,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T04:01:02-08:00"
+      },
+      {
+        "event_id": "EV-8842",
+        "ts": "2026-12-24T06:58:12-08:00",
+        "type": "CHASSIS_SWAP_WAIVED",
+        "description": "Chassis swap performed by carrier crew at Incheon gate; chassis-split fee WAIVED under contract rider 4.2 (carrier-performed swap).",
+        "source": "terminal_edi",
+        "charge_code": "CHS",
+        "waiver": true,
+        "amount_usd": 130.0,
+        "rider": "4.2",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T06:58:19-08:00"
+      },
+      {
+        "event_id": "EV-8843",
+        "ts": "2026-12-24T07:02:00-08:00",
+        "type": "PRE_PULL_ORDER",
+        "description": "Pre-pull order executed — move from LBCT stack to pre-pull yard",
+        "source": "dispatch_console",
+        "charge_code": "PRE",
+        "waiver": false,
+        "terminal": "LGB-LBCT",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T07:02:05-08:00"
+      },
+      {
+        "event_id": "EV-8844",
+        "ts": "2026-12-25T00:10:00",
+        "type": "GATE_OUT",
+        "description": "Gate out at Hanul Cold Chain — dock B-4; recorded from driver app",
+        "source": "driver_app",
+        "tz_source": "device_local_no_offset",
+        "device_id": "DRV-APP-4107",
+        "location": {
+          "lat": 37.4582,
+          "lng": 126.684,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 11
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-25T00:10:22"
+      },
+      {
+        "event_id": "EV-8845",
+        "ts": "2026-12-24T13:05:00-08:00",
+        "type": "EMPTY_RETURN_ORDER",
+        "description": "Empty return order issued to LGB-LBCT",
+        "source": "dispatch_console",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T13:05:03-08:00"
+      },
+      {
+        "event_id": "EV-8846",
+        "ts": "2026-12-24T15:40:00-08:00",
+        "type": "EMPTY_RETURN_ORDER",
+        "description": "Empty return reminder sent to driver",
+        "source": "dispatch_console",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T15:40:04-08:00"
+      },
+      {
+        "event_id": "EV-8847",
+        "ts": "2026-12-24T04:05:00-08:00",
+        "type": "REEFER_PLUG",
+        "description": "Reefer plugged at dock B-4 (shore power)",
+        "source": "reefer_gateway",
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T04:05:06-08:00"
+      },
+      {
+        "event_id": "EV-8848",
+        "ts": "2026-12-24T07:11:00-08:00",
+        "type": "REEFER_PLUG",
+        "description": "Reefer unplugged at dock B-4",
+        "source": "reefer_gateway",
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T07:11:05-08:00"
+      },
+      {
+        "event_id": "EV-8849",
+        "ts": "2026-12-24T00:30:00-08:00",
+        "type": "FUEL_NOTE",
+        "description": "Fuel surcharge band 2026-Q4 applies (informational)",
+        "source": "billing",
+        "payload_version": "1.0",
+        "ingested_at": "2026-12-24T00:30:01-08:00"
+      },
+      {
+        "event_id": "EV-8851",
+        "ts": "2026-12-24T02:00:00-08:00",
+        "type": "FUEL_NOTE",
+        "description": "Fuel surcharge band 2026-Q4 applies (informational)",
+        "source": "billing",
+        "payload_version": "1.0",
+        "ingested_at": "2026-12-24T02:00:01-08:00"
+      },
+      {
+        "event_id": "EV-8852",
+        "ts": "2026-12-24T03:20:00-08:00",
+        "type": "DRIVER_CHECKIN",
+        "description": "Driver check-in at gate (PIN verified)",
+        "source": "gate_scanner",
+        "payload_version": "1.4",
+        "ingested_at": "2026-12-24T03:20:02-08:00"
+      },
+      {
+        "event_id": "EV-8853",
+        "ts": "2026-12-24T07:15:00-08:00",
+        "type": "DRIVER_CHECKIN",
+        "description": "Driver check-out at gate",
+        "source": "gate_scanner",
+        "payload_version": "1.4",
+        "ingested_at": "2026-12-24T07:15:02-08:00"
+      },
+      {
+        "event_id": "EV-8854",
+        "ts": "2026-12-24T16:00:00-08:00",
+        "type": "CHASSIS_RETURN",
+        "description": "Chassis returned to pool",
+        "source": "chassis_roster",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T16:00:03-08:00"
+      }
+    ],
+    "PCFU5021173": [
+      {
+        "event_id": "EV-7001",
+        "ts": "2026-12-24T02:31:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-2210",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.2141,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 0,
+        "heading_deg": 90,
+        "odometer_mi": 98110,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T02:31:04-08:00"
+      },
+      {
+        "event_id": "EV-7002",
+        "ts": "2026-12-24T02:58:40-08:00",
+        "type": "GATE_IN",
+        "description": "Gate in at Hanul Cold Chain — dock A-1 (Incheon)",
+        "source": "gate_scanner",
+        "location": {
+          "lat": 37.4581,
+          "lng": 126.6842,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 5
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T02:58:44-08:00"
+      },
+      {
+        "event_id": "EV-7003",
+        "ts": "2026-12-24T03:10:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-5021173",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.4,
+          "return_c": -17.6,
+          "ambient_c": 9.5,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T03:10:06-08:00"
+      },
+      {
+        "event_id": "EV-7004",
+        "ts": "2026-12-24T05:38:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-5021173",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.2,
+          "return_c": -17.5,
+          "ambient_c": 10.1,
+          "door_open": true,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T05:38:06-08:00"
+      },
+      {
+        "event_id": "EV-7005",
+        "ts": "2026-12-24T05:40:00-08:00",
+        "type": "GATE_OUT",
+        "description": "Gate out at Hanul Cold Chain — dock A-1",
+        "source": "terminal_edi",
+        "location": {
+          "lat": 37.4582,
+          "lng": 126.684,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 9
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T05:40:04-08:00"
+      },
+      {
+        "event_id": "EV-7006",
+        "ts": "2026-12-24T05:50:00-08:00",
+        "type": "PRE_PULL_ORDER",
+        "description": "Pre-pull order executed — move from LBCT stack to pre-pull yard",
+        "source": "dispatch_console",
+        "charge_code": "PRE",
+        "waiver": false,
+        "terminal": "LGB-LBCT",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T05:50:04-08:00"
+      },
+      {
+        "event_id": "EV-7007",
+        "ts": "2026-12-24T06:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "DELIVERY_ORDER uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "DELIVERY_ORDER",
+          "pages": 2,
+          "format": "pdf",
+          "size_kb": 210
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T06:00:09-08:00"
+      },
+      {
+        "event_id": "EV-7008",
+        "ts": "2026-12-24T06:20:00-08:00",
+        "type": "DOCUMENT",
+        "description": "POD_DRAFT uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "POD_DRAFT",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 164
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T06:20:09-08:00"
+      },
+      {
+        "event_id": "EV-7009",
+        "ts": "2026-12-24T06:30:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Yard shift within LBCT",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T06:30:05-08:00"
+      },
+      {
+        "event_id": "EV-7010",
+        "ts": "2026-12-24T06:40:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9109 assigned to tractor 82BA2210",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9109",
+        "device_id": "TRK-82BA-2210",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2128,
+          "geofence": "LBCT_YARD",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T06:40:03-08:00"
+      },
+      {
+        "event_id": "EV-7011",
+        "ts": "2026-12-24T07:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "TERMINAL_RECEIPT uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "TERMINAL_RECEIPT",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 132
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T07:00:09-08:00"
+      },
+      {
+        "event_id": "EV-7012",
+        "ts": "2026-12-24T07:10:00-08:00",
+        "type": "EMPTY_RETURN_ORDER",
+        "description": "Empty return order issued to LGB-LBCT",
+        "source": "dispatch_console",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T07:10:03-08:00"
+      },
+      {
+        "event_id": "EV-7013",
+        "ts": "2026-12-24T08:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-2210",
+        "location": {
+          "lat": 33.73,
+          "lng": -118.23,
+          "accuracy_m": 12,
+          "geofence": "I-710_SOUTH"
+        },
+        "speed_mph": 41,
+        "heading_deg": 180,
+        "odometer_mi": 98142,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T08:00:04-08:00"
+      },
+      {
+        "event_id": "EV-7014",
+        "ts": "2026-12-24T09:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-2210",
+        "location": {
+          "lat": 33.738,
+          "lng": -118.22,
+          "accuracy_m": 11,
+          "geofence": "I-710_SOUTH"
+        },
+        "speed_mph": 36,
+        "heading_deg": 170,
+        "odometer_mi": 98170,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T09:00:04-08:00"
+      },
+      {
+        "event_id": "EV-7015",
+        "ts": "2026-12-24T10:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-2210",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.214,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 4,
+        "heading_deg": 5,
+        "odometer_mi": 98188,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T10:00:04-08:00"
+      },
+      {
+        "event_id": "EV-7016",
+        "ts": "2026-12-24T10:05:00-08:00",
+        "type": "CHASSIS_RETURN",
+        "description": "Chassis returned to pool",
+        "source": "chassis_roster",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T10:05:03-08:00"
+      },
+      {
+        "event_id": "EV-7017",
+        "ts": "2026-12-24T11:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-PCFU-5021173",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.1,
+          "return_c": -17.8,
+          "ambient_c": 10.4,
+          "door_open": false,
+          "defrost_cycle": true
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T11:00:06-08:00"
+      },
+      {
+        "event_id": "EV-7018",
+        "ts": "2026-12-24T12:00:00-08:00",
+        "type": "FUEL_NOTE",
+        "description": "Fuel surcharge band 2026-Q4 applies (informational)",
+        "source": "billing",
+        "payload_version": "1.0",
+        "ingested_at": "2026-12-24T12:00:01-08:00"
+      },
+      {
+        "event_id": "EV-7019",
+        "ts": "2026-12-24T13:00:00-08:00",
+        "type": "DRIVER_CHECKIN",
+        "description": "Driver check-out at gate",
+        "source": "gate_scanner",
+        "payload_version": "1.4",
+        "ingested_at": "2026-12-24T13:00:02-08:00"
+      },
+      {
+        "event_id": "EV-7020",
+        "ts": "2026-12-24T14:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "SEAL_PHOTO uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "SEAL_PHOTO",
+          "pages": 1,
+          "format": "jpg",
+          "size_kb": 480
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T14:00:09-08:00"
+      }
+    ],
+    "TLLU7742019": [
+      {
+        "event_id": "EV-8001",
+        "ts": "2026-12-24T04:12:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-3905",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.214,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 0,
+        "heading_deg": 45,
+        "odometer_mi": 65120,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T04:12:04-08:00"
+      },
+      {
+        "event_id": "EV-8002",
+        "ts": "2026-12-24T04:57:30-08:00",
+        "type": "GATE_IN",
+        "description": "Gate in at Hanul Cold Chain — dock C-2 (Incheon)",
+        "source": "gate_scanner",
+        "location": {
+          "lat": 37.4581,
+          "lng": 126.6842,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 5
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T04:57:34-08:00"
+      },
+      {
+        "event_id": "EV-8003",
+        "ts": "2026-12-24T05:20:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-TLLU-7742019",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.5,
+          "return_c": -17.5,
+          "ambient_c": 8.8,
+          "door_open": false,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T05:20:06-08:00"
+      },
+      {
+        "event_id": "EV-8004",
+        "ts": "2026-12-24T06:40:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-TLLU-7742019",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.3,
+          "return_c": -17.6,
+          "ambient_c": 9.2,
+          "door_open": true,
+          "defrost_cycle": false
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T06:40:06-08:00"
+      },
+      {
+        "event_id": "EV-8005",
+        "ts": "2026-12-25T00:05:00",
+        "type": "GATE_OUT",
+        "description": "Gate out at Hanul Cold Chain — dock C-2; recorded from driver app",
+        "source": "driver_app",
+        "tz_source": "device_local_no_offset",
+        "device_id": "DRV-APP-3905",
+        "location": {
+          "lat": 37.4582,
+          "lng": 126.684,
+          "geofence": "HANUL_INCHEON",
+          "accuracy_m": 10
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-25T00:05:19"
+      },
+      {
+        "event_id": "EV-8006",
+        "ts": "2026-12-24T07:20:00-08:00",
+        "type": "PRE_PULL_ORDER",
+        "description": "Pre-pull order executed — move from LBCT stack to pre-pull yard",
+        "source": "dispatch_console",
+        "charge_code": "PRE",
+        "waiver": false,
+        "terminal": "LGB-LBCT",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T07:20:05-08:00"
+      },
+      {
+        "event_id": "EV-8007",
+        "ts": "2026-12-24T07:30:00-08:00",
+        "type": "TERMINAL_MOVE",
+        "description": "Yard shift within LBCT",
+        "source": "terminal_edi",
+        "device_id": "TT-2291",
+        "location": {
+          "lat": 33.7421,
+          "lng": -118.2135,
+          "geofence": "LBCT_PIER_E",
+          "accuracy_m": 15
+        },
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T07:30:05-08:00"
+      },
+      {
+        "event_id": "EV-8008",
+        "ts": "2026-12-24T07:40:00-08:00",
+        "type": "CHASSIS_ASSIGN",
+        "description": "Chassis PDR-9120 assigned to tractor 82BA3905",
+        "source": "chassis_roster",
+        "chassis_id": "PDR-9120",
+        "device_id": "TRK-82BA-3905",
+        "location": {
+          "lat": 33.7423,
+          "lng": -118.2128,
+          "geofence": "LBCT_YARD",
+          "accuracy_m": 20
+        },
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T07:40:03-08:00"
+      },
+      {
+        "event_id": "EV-8009",
+        "ts": "2026-12-24T08:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "DELIVERY_ORDER uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "DELIVERY_ORDER",
+          "pages": 2,
+          "format": "pdf",
+          "size_kb": 204
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T08:00:09-08:00"
+      },
+      {
+        "event_id": "EV-8010",
+        "ts": "2026-12-24T08:10:00-08:00",
+        "type": "DOCUMENT",
+        "description": "POD_DRAFT uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "POD_DRAFT",
+          "pages": 1,
+          "format": "pdf",
+          "size_kb": 171
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T08:10:09-08:00"
+      },
+      {
+        "event_id": "EV-8011",
+        "ts": "2026-12-24T08:20:00-08:00",
+        "type": "EMPTY_RETURN_ORDER",
+        "description": "Empty return order issued to LGB-LBCT",
+        "source": "dispatch_console",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T08:20:03-08:00"
+      },
+      {
+        "event_id": "EV-8012",
+        "ts": "2026-12-24T09:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-3905",
+        "location": {
+          "lat": 33.73,
+          "lng": -118.23,
+          "accuracy_m": 12,
+          "geofence": "I-710_SOUTH"
+        },
+        "speed_mph": 39,
+        "heading_deg": 180,
+        "odometer_mi": 65152,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T09:00:04-08:00"
+      },
+      {
+        "event_id": "EV-8013",
+        "ts": "2026-12-24T10:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-3905",
+        "location": {
+          "lat": 33.738,
+          "lng": -118.22,
+          "accuracy_m": 11,
+          "geofence": "I-710_SOUTH"
+        },
+        "speed_mph": 33,
+        "heading_deg": 170,
+        "odometer_mi": 65180,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T10:00:04-08:00"
+      },
+      {
+        "event_id": "EV-8014",
+        "ts": "2026-12-24T11:00:00-08:00",
+        "type": "GPS_PING",
+        "description": "AIS/telematics position report",
+        "source": "telematics_gateway",
+        "device_id": "TRK-82BA-3905",
+        "location": {
+          "lat": 33.742,
+          "lng": -118.214,
+          "accuracy_m": 8,
+          "geofence": "LBCT_YARD"
+        },
+        "speed_mph": 2,
+        "heading_deg": 10,
+        "odometer_mi": 65198,
+        "payload_version": "3.1",
+        "ingested_at": "2026-12-24T11:00:04-08:00"
+      },
+      {
+        "event_id": "EV-8015",
+        "ts": "2026-12-24T11:15:00-08:00",
+        "type": "CHASSIS_RETURN",
+        "description": "Chassis returned to pool",
+        "source": "chassis_roster",
+        "payload_version": "2.0",
+        "ingested_at": "2026-12-24T11:15:03-08:00"
+      },
+      {
+        "event_id": "EV-8016",
+        "ts": "2026-12-24T12:00:00-08:00",
+        "type": "TEMP_READING",
+        "description": "Reefer telemetry sample",
+        "source": "reefer_gateway",
+        "device_id": "RF-TLLU-7742019",
+        "temperature": {
+          "setpoint_c": -18.0,
+          "supply_c": -18.2,
+          "return_c": -17.7,
+          "ambient_c": 10.0,
+          "door_open": false,
+          "defrost_cycle": true
+        },
+        "payload_version": "2.4",
+        "ingested_at": "2026-12-24T12:00:06-08:00"
+      },
+      {
+        "event_id": "EV-8017",
+        "ts": "2026-12-24T13:00:00-08:00",
+        "type": "FUEL_NOTE",
+        "description": "Fuel surcharge band 2026-Q4 applies (informational)",
+        "source": "billing",
+        "payload_version": "1.0",
+        "ingested_at": "2026-12-24T13:00:01-08:00"
+      },
+      {
+        "event_id": "EV-8018",
+        "ts": "2026-12-24T14:00:00-08:00",
+        "type": "DRIVER_CHECKIN",
+        "description": "Driver check-in at gate (PIN verified)",
+        "source": "gate_scanner",
+        "payload_version": "1.4",
+        "ingested_at": "2026-12-24T14:00:02-08:00"
+      },
+      {
+        "event_id": "EV-8019",
+        "ts": "2026-12-24T15:00:00-08:00",
+        "type": "DRIVER_CHECKIN",
+        "description": "Driver check-out at gate",
+        "source": "gate_scanner",
+        "payload_version": "1.4",
+        "ingested_at": "2026-12-24T15:00:02-08:00"
+      },
+      {
+        "event_id": "EV-8020",
+        "ts": "2026-12-24T16:00:00-08:00",
+        "type": "DOCUMENT",
+        "description": "SEAL_PHOTO uploaded to portal",
+        "source": "document_service",
+        "document": {
+          "doc_type": "SEAL_PHOTO",
+          "pages": 1,
+          "format": "jpg",
+          "size_kb": 502
+        },
+        "payload_version": "1.9",
+        "ingested_at": "2026-12-24T16:00:09-08:00"
+      }
+    ]
+  }
+}

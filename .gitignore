@@ -1,0 +1,16 @@
+# local secrets — never commit
+.env
+.env.*
+!.env.example
+
+# local scratch
+.scratch/
+__pycache__/
+*.pyc
+.venv/
+runs/_dryrun/
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/

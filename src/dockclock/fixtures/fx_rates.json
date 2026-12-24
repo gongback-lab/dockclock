@@ -1,0 +1,14 @@
+{
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "pair": "USD/KRW",
+    "krw_per_usd": 1468.5,
+    "source": "Korea Foreign Exchange Settlement (KEB Hana base rate, 09:00 KST)"
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "pair": "USD/KRW",
+    "krw_per_usd": 1466.9,
+    "source": "Korea Foreign Exchange Settlement (KEB Hana base rate, 09:00 KST)"
+  }
+}

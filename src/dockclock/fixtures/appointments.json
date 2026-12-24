@@ -1,0 +1,38 @@
+{
+  "APT-4471": {
+    "appointment_id": "APT-4471",
+    "carrier": "Pacific Drayage LLC",
+    "container": "PCFU4829137",
+    "terminal": "LGB-LBCT",
+    "gate_open": "2026-12-24T04:00:00-08:00",
+    "window_minutes": 120,
+    "free_minutes": 120,
+    "timezone": "America/Los_Angeles",
+    "move_type": "live unload",
+    "notes": "Live unload at Hanul Cold Chain, Incheon. Empty return to LGB-LBCT."
+  },
+  "APT-4488": {
+    "appointment_id": "APT-4488",
+    "carrier": "Pacific Drayage LLC",
+    "container": "PCFU5021173",
+    "terminal": "LGB-LBCT",
+    "gate_open": "2026-12-24T03:00:00-08:00",
+    "window_minutes": 120,
+    "free_minutes": 120,
+    "timezone": "America/Los_Angeles",
+    "move_type": "live unload",
+    "notes": "Live unload at Hanul Cold Chain, Incheon. Empty return to LGB-LBCT."
+  },
+  "APT-4502": {
+    "appointment_id": "APT-4502",
+    "carrier": "Pacific Drayage LLC",
+    "container": "TLLU7742019",
+    "terminal": "LGB-LBCT",
+    "gate_open": "2026-12-24T05:00:00-08:00",
+    "window_minutes": 120,
+    "free_minutes": 120,
+    "timezone": "America/Los_Angeles",
+    "move_type": "live unload",
+    "notes": "Live unload at Hanul Cold Chain, Incheon. Empty return to LGB-LBCT."
+  }
+}

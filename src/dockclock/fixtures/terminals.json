@@ -1,0 +1,16 @@
+{
+  "LGB-LBCT": {
+    "code": "LGB-LBCT",
+    "name": "Long Beach Container Terminal — Pier E",
+    "port": "Port of Long Beach, CA",
+    "timezone": "America/Los_Angeles",
+    "harbor": "San Pedro Bay"
+  },
+  "LAX-WILM": {
+    "code": "LAX-WILM",
+    "name": "Wilson Terminal — Los Angeles",
+    "port": "Port of Los Angeles, CA",
+    "timezone": "America/Los_Angeles",
+    "harbor": "San Pedro Bay"
+  }
+}

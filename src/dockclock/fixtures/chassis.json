@@ -1,0 +1,23 @@
+{
+  "PDR-9104": {
+    "chassis_id": "PDR-9104",
+    "type": "40' gooseneck",
+    "owner": "Pacific Drayage LLC",
+    "pool": "LBCT",
+    "last_inspection": "2026-11-30"
+  },
+  "PDR-9109": {
+    "chassis_id": "PDR-9109",
+    "type": "40' gooseneck",
+    "owner": "Pacific Drayage LLC",
+    "pool": "LBCT",
+    "last_inspection": "2026-12-02"
+  },
+  "PDR-9120": {
+    "chassis_id": "PDR-9120",
+    "type": "40' gooseneck",
+    "owner": "Pacific Drayage LLC",
+    "pool": "LBCT",
+    "last_inspection": "2026-12-06"
+  }
+}
