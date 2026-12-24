@@ -9,6 +9,10 @@ drafts a dispute.
 This repository is the entry for the **Sentry Agent Tracing Challenge**: the same three invoices were
 audited by two releases, both traced for real with Sentry Agent Tracing:
 
+- Write-up: **https://dev.to/gongback-lab/sentry-showed-zero-tool-errors-my-audit-agent-approved-a-1835-overcharge-3gnl**
+- Live trace replay: **https://gongback-lab.github.io/dockclock/**
+- Sentry project: `gongback-lab / dockclock` (free Developer plan)
+
 | | release | verdict on the invoices |
 |---|---|---|
 | Before | `before-1.0.0` (tag `before-1.0.0`, commit `779881d`) | **0 / 3 invoices correct** — approved a $1,835 overcharge and disputed a clean invoice. Every tool span was green. |
