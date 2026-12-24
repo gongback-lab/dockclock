@@ -38,8 +38,8 @@ portal memo says it: *"Driver-app gate-out recorded 2026-12-25 00:10 (device loc
 attached)."* The Incheon gate note says the truck left at `12/25(금) 00:10 KST` — which is
 `2026-12-24 07:10 PST`, not `2026-12-25 00:10 PST`.
 
-`before-1.0.0` **approved the $2,162.50 in full**, in 15 model calls and 111,250 tokens, with **zero tool
-errors**. The trace is below — every span is green.
+`before-1.0.0` **approved the $2,162.50 in full**, in 18 model calls and 111,250 tokens, with **zero tool
+errors**. The trace is below — every tool span is green.
 
 ---
 
@@ -49,7 +49,7 @@ errors**. The trace is below — every span is green.
 |---|---|---|---|
 | 1 | **Timezone relabel instead of conversion** — `to_pacific()` stamped the Pacific zone on the KST wall clock | `execute_tool convert_to_pacific` input `2026-12-25 00:10` → result `pacific_time: 2026-12-25T00:10:00-08:00` (17 h late). `compute_detention` then returned 18.5 h / $1,757.50 — exactly what the carrier billed. | attach `Asia/Seoul`, then `.astimezone(America/Los_Angeles)` → `2026-12-24T07:10:00-08:00` → 70 min overrun → 1.5 h → **$142.50** |
 | 2 | **A 503 swallowed into an empty list** — `get_container_events` caught the portal outage and returned `{"ok": true, "count": 0, "events": []}` | the tool span is `ok`, 66 B, result `{"ok": true, "count": 0, "events": []}`; the model concluded "no waiver event" and allowed the $130 chassis split | `PortalUnavailable` (retryable) propagates → the span turns **red**, the harness retries once (`0 B · 0.03 ms error` → `1.17 kB · 2.61 ms ok`), and the waiver `EV-8842` is found → **$0.00** |
-| 3 | **Tariff cache keyed by charge code only** — a look-up for `LGB-LBCT / PRE` returned the cached `LAX-WILM / PRE` record | `execute_tool get_tariff` called with `terminal: "LGB-LBCT", charge_code: "PRE"` returned `terminal: "LAX-WILM", rate_usd: 275` in 0.08 ms (cache hit); the model approved $275 instead of the correct $185 | cache key `(terminal, charge_code)` → `LGB-LBCT → $185` → **$185.00** |
+| 3 | **Tariff cache keyed by charge code only** — a look-up for `LGB-LBCT / PRE` returned the cached `LAX-WILM / PRE` record | `execute_tool get_tariff` called with `terminal: "LGB-LBCT", charge_code: "PRE"` returned `terminal: "LAX-WILM", rate_usd: 275` in 0.03 ms (cache hit; 293 B, 0.15 ms on the LAX-WILM miss); the model approved $275 instead of the correct $185 | cache key `(terminal, charge_code)` → `LGB-LBCT → $185` → **$185.00** |
 | 4 | **Token bloat** — 18 verbose catalogue tools on every call, a 143-event feed returned verbatim, a ~460-word prompt | 4,303 tokens of tool definitions × 18 model calls ≈ **77k of the trace's 111k tokens (69%)**; the 143-event feed is 55 kB (~14k tokens) per copy | staged exposure: **3** tools on intake (~216 tok), **10** on working calls (~1,031 tok), **2** on the closing call (~127 tok); charge-relevant projection of the feed (5 rows of 143); 300-word prompt |
 
 The story the dashboard missed: in `before-1.0.0` the only red spans were two transient model-API 503s
@@ -192,7 +192,7 @@ PRE tariff).
 | File | What it shows |
 |---|---|
 | `screenshots/before-01-ai-agents-overview.png` | AI Agents Overview, before only: 41 LLM calls, 245,280 tokens, $0.0445, 3 traces |
-| `screenshots/before-02-trace-agent-activity.png` | Trace `db066713…` Agent Activity timeline (18 chat calls, 15 tools, all green) |
+| `screenshots/before-02-trace-agent-activity.png` | Trace `db066713…` Agent Activity timeline (18 chat calls, 15 tools, every tool span green — one transient model 503 chat span) |
 | `screenshots/before-03-tool-convert-to-pacific.png` | `convert_to_pacific` output `2026-12-25T00:10:00-08:00` |
 | `screenshots/before-04-tool-container-events-empty.png` | `get_container_events` output `{"ok": true, "count": 0, "events": []}` (66 B, status ok) |
 | `screenshots/before-05-tool-tariff-cache-poison.png` | `get_tariff(LGB-LBCT, PRE)` returning `terminal: LAX-WILM, rate_usd: 275` in 0.03 ms |

@@ -1,6 +1,6 @@
-Every span in Sentry was green.
+Every tool span in Sentry was green.
 
-My agent had made 15 tool calls, 18 model calls, and it had just approved a carrier invoice for **$2,162.50** that was wrong by **$1,835.00**. Zero tool errors. No red spans. A perfectly reconciled-looking waterfall.
+My agent had made 15 tool calls, 18 model calls, and it had just approved a carrier invoice for **$2,162.50** that was wrong by **$1,835.00**. Zero tool errors. No red tool spans. A perfectly reconciled-looking waterfall.
 
 This is the story of **DockClock**, the detention-fee audit agent I built for our Incheon cold-chain dock, the four silent failures Sentry Agent Tracing let me see, and the before/after numbers.
 
@@ -15,7 +15,7 @@ Our Incheon warehouse loads reefer containers overnight. The night crew writes g
 
 Every week the carrier sends invoices and someone has to reconcile them. That "someone" is now an agent:
 
-- **DockClock** (Python 3.12, Google Gen AI SDK, `gemini-3.5-flash-lite`) runs a function-calling loop over three records: the carrier **invoice**, the **appointment** (appointment terminal, gate-open in Pacific time, free minutes), the **night-shift gate note** (KST), the **terminal tariff**, and the carrier's **container event feed** (143 events, including the one that says a chassis-split fee was waived).
+- **DockClock** (Python 3.12, Google Gen AI SDK, `gemini-3.5-flash-lite`) runs a function-calling loop over five records: the carrier **invoice**, the **appointment** (appointment terminal, gate-open in Pacific time, free minutes), the **night-shift gate note** (KST), the **terminal tariff**, and the carrier's **container event feed** (143 events, including the one that says a chassis-split fee was waived).
 - It ends with exactly one recorded decision: **`approve_invoice`**, **`draft_dispute`** (per-line allowed amounts, reasons, total to dispute), or **`escalate_to_human`** (when evidence is missing).
 - Every run is traced with **Sentry Agent Tracing** (free Developer plan): `sentry-sdk==3.1.0` with `GoogleGenAIIntegration`. Each model call is a `gen_ai.chat` span (model, messages, tool definitions, token usage); every tool execution is a `gen_ai.execute_tool` span (arguments, result, status); each turn is wrapped in one `gen_ai.invoke_agent` span. A shared `gen_ai.conversation.id` stitches the turns into a Conversation.
 
@@ -59,13 +59,13 @@ The carrier's portal memo says it out loud: *"Driver-app gate-out recorded 2026-
 
 *AI Agents Overview, `before-1.0.0`: 41 LLM calls, 245,280 tokens, $0.0445, 35 tool calls — and 0 tool errors.*
 
-The `INV-LAX-88213` trace (`db066713…`) is an 18-call, 15-tool waterfall. Nothing is red. Here is the agent activity timeline:
+The `INV-LAX-88213` trace (`db066713…`) is an 18-call, 15-tool waterfall. The one red mark is a transient model 503 at the top; every tool span is green. Here is the agent activity timeline:
 
 ![Before trace — Agent Activity timeline](https://raw.githubusercontent.com/gongback-lab/dockclock/main/screenshots/before-02-trace-agent-activity.png)
 
-*Trace `db066713…` in Explore → Traces → Agent Activity. All green.*
+*Trace `db066713…` in Explore → Traces → Agent Activity. Every tool span is green — the red chat span at the top is a transient model 503.*
 
-And here is what each of three spans was quietly telling us.
+And here is what each of these three spans was quietly telling us.
 
 ### Finding 1 — `convert_to_pacific` relabelled the zone instead of converting it
 
@@ -91,17 +91,17 @@ Look at the difference between those two states in Sentry: a failed request and 
 
 ![get_tariff cache poison before](https://raw.githubusercontent.com/gongback-lab/dockclock/main/screenshots/before-05-tool-tariff-cache-poison.png)
 
-*The call asked for `terminal: "LGB-LBCT", charge_code: "PRE"`; the result says `terminal: "LAX-WILM", rate_usd: 275` — and it came back in 0.08 ms, 91% faster than average, because it was a cache hit.*
+*The call asked for `terminal: "LGB-LBCT", charge_code: "PRE"`; the result says `terminal: "LAX-WILM", rate_usd: 275` — and it came back in 0.03 ms (Result Size 293 B), 91% faster than the 0.35 ms average, because it was a cache hit.*
 
 The tariff cache was keyed by **charge code only**. The agent had looked up LAX-WILM/PRE first (the terminal printed on the invoice line), which cached `$275` under the key `PRE`; the look-up for the appointment terminal `LGB-LBCT` returned the cached LAX record. The model "confirmed" $275 against a tariff that said $275 — because it was the same object.
 
-Sentry's waterfall is what made this one obvious: the two `get_tariff` rows have identical result sizes (316 B) and the slow/fast durations give it away (0.888 ms on the miss, 0.031 ms on every cache hit), and the Output tab shows a `terminal` that does not match the argument.
+Sentry's waterfall is what made this one obvious: both `PRE` rows have identical result sizes (293 B) and the slow/fast durations give it away (0.15 ms on the LAX-WILM miss, 0.03 ms on the LGB-LBCT cache hit). The same pattern repeats for `DET` (316 B: 0.89 ms → 0.03 ms) and `CHS` (309 B: 0.16 ms → 0.03 ms), and the Output tab shows a `terminal` that does not match the argument.
 
 ### Finding 4 — 4,303 tokens of tool definitions on every call
 
 The tool registry was the platform team's whole catalogue: **18 tools** with the internal catalogue description (purpose, when to use, when not to use, returns, policy). That JSON was **17,212 characters ≈ 4,300 tokens, sent on every single model call**. On this trace: 18 model calls × ~4,300 tokens ≈ **77k of the trace's 111,250 tokens (69%)** was tool schema the model never used.
 
-The event feed made it worse: `get_container_events` returned all 143 GPS pings and reefer readings verbatim — 55 kB (~14k tokens) copied into the context for one row (`waiver: true`) that matters.
+The event feed made it worse: `get_container_events` returned all 143 events — GPS pings, reefer readings and more — verbatim: 55 kB (~14k tokens) copied into the context for one row (`waiver: true`) that matters.
 
 ---
 
@@ -184,7 +184,7 @@ Same registry, much smaller contract: one line per tool, essential parameters on
 | `working` | 10 — conversion, tariffs, detention, events, rider, the 3 decision tools, FX | ~1,031 tokens |
 | `closing` | 2 — `get_fx_rate`, `convert_currency` | ~127 tokens |
 
-The 18-tool verbose catalogue was ~4,300 tokens **per call**. `get_container_events` now returns only the charge-relevant rows (events with a `charge_code`, a `waiver`, or a gate event) — 5 rows out of 143 — with `total_events: 143` kept for context. The system prompt went from ~460 to ~300 words. And `draft_dispute` now **derives** `dispute_total_usd` from the allowed lines instead of trusting the model's subtraction (one run slipped by $30).
+The 18-tool verbose catalogue was ~4,300 tokens **per call**. `get_container_events` now returns only the charge-relevant rows (events with a `charge_code`, a `waiver`, or a gate event) — 5 rows out of 143 — with `total_events: 143` kept for context. The system prompt went from ~460 to ~300 words. And `draft_dispute` now **derives** `dispute_total_usd` from the allowed lines instead of trusting the model's subtraction (one run's model arithmetic slipped by $85).
 
 ![After — convert_to_pacific output](https://raw.githubusercontent.com/gongback-lab/dockclock/main/screenshots/after-06-tool-convert-to-pacific.png)
 
@@ -254,7 +254,7 @@ The second turn of the conversation is the broker follow-up ("Finance needs the 
 
 ![Before conversation transcript](https://raw.githubusercontent.com/gongback-lab/dockclock/main/screenshots/before-08-conversation-transcript.png)
 
-*The `before-1.0.0` conversation replay: "Decision: Approved … The container event feed shows no waiver event (waiver: true), so the invoiced charge stands." It wrote that sentence after receiving `{"count": 0, "events": []}`.*
+*The `before-1.0.0` conversation replay: "Decision: Approved … The container event feed (get_container_events) shows no waiver event (waiver: true), so the invoiced charge stands per the tariff." It wrote that sentence after receiving `{"count": 0, "events": []}`.*
 
 ![After conversation transcript](https://raw.githubusercontent.com/gongback-lab/dockclock/main/screenshots/after-05-conversation-transcript.png)
 
@@ -280,6 +280,6 @@ The before release had **0 tool error spans** out of 35 — and two of those cal
 ## What I'd tell the next builder
 
 1. **"Zero tool errors" is not a health metric.** Before the fix, DockClock's error rate was 0% because it caught its own outage and called it an empty list. If a tool can return *"I don't know"* as *"nothing found"*, your dashboard cannot tell the difference.
-2. **Read the tool span's arguments and result side by side.** All three bugs were visible in a single span: an output timestamp 17 hours off, a `terminal` in the result that doesn't match the argument, `count: 0` with `ok: true`.
+2. **Read the tool span's arguments and result side by side.** Each of the three bugs was visible in a single span: an output timestamp 17 hours off, a `terminal` in the result that doesn't match the argument, `count: 0` with `ok: true`.
 3. **Compare correctness, not just confidence.** The before agent was *fluent* — it produced a tidy audit summary, a KRW figure for the broker and a sentence per line. It was also wrong on 6 of 7 lines.
 4. **When the fix is real, your error count may go up.** That's the cost of no longer lying to yourself.
