@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DockClock — a Sentry Agent Tracing replay</title>
+<meta name="description" content="Replay of two real DockClock audit traces recorded with Sentry Agent Tracing: before-1.0.0 (approved a $1,835 overcharge, all spans green) and after-2.0.0 (found it).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>DockClock — trace replay</h1>
+  <p>Sentry Agent Tracing, project <code>dockclock</code> (org <code>gongback-lab</code>) · the same invoice audited by <code>before-1.0.0</code> and <code>after-2.0.0</code> · spans, tokens and costs below come straight from Sentry's spans dataset.</p>
+</header>
+<main>
+  <section id="invoice-card" class="card"></section>
+
+  <section class="controls">
+    <div class="toggle" role="tablist" aria-label="Pick the release to replay">
+      <button data-run="before" class="active" role="tab">before-1.0.0 <span class="tag">· buggy</span></button>
+      <button data-run="after" role="tab">after-2.0.0 <span class="tag">· fixed</span></button>
+    </div>
+  </section>
+
+  <section id="kpis" class="kpis"></section>
+  <section id="verdict"></section>
+
+  <section class="card">
+    <h2>Waterfall — gen_ai spans in time order</h2>
+    <div id="waterfall" class="wf"></div>
+    <div class="small" style="margin-top:10px">Bar width is relative to the slowest model call. “AI” = <code>gen_ai.chat</code> (model + tokens + cost); “T” = <code>gen_ai.execute_tool</code> (arguments + result). Click any span.</div>
+    <div id="span-detail" class="card" style="margin-top:14px; background:#0d1530"></div>
+  </section>
+
+  <section class="card transcript">
+    <h2>Conversation replay</h2>
+    <div id="transcript"></div>
+  </section>
+
+  <section class="card">
+    <h2>All three invoices — before vs after</h2>
+    <div id="matrix" style="overflow-x:auto"></div>
+  </section>
+</main>
+<footer>
+  Data exported from Sentry (spans: <code>gen_ai.invoke_agent</code>, <code>gen_ai.chat</code>, <code>gen_ai.execute_tool</code>) by <code>scripts/export_demo.py</code>.
+  Fixtures are synthetic; the traces are real Sentry telemetry.
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
