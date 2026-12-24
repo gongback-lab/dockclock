@@ -1,0 +1,184 @@
+{
+  "before-1.0.0": {
+    "traces": [
+      {
+        "trace": "db066713a18d4a70bf17593ef20b53b9",
+        "conversation": "conv-88213-before",
+        "llm_calls": 18,
+        "tool_calls": 15,
+        "errors": 2,
+        "chat_errors": 1,
+        "tool_errors": 0,
+        "input_tokens": 110146,
+        "output_tokens": 1104,
+        "total_tokens": 111250,
+        "cache_read_tokens": 63445,
+        "cost_usd": 0.018674,
+        "wall_seconds": 110.9,
+        "tools": {
+          "get_invoice": 1,
+          "get_appointment": 1,
+          "get_gate_note": 1,
+          "convert_to_pacific": 1,
+          "get_tariff": 6,
+          "get_container_events": 1,
+          "get_contract_rider": 1,
+          "compute_detention": 1,
+          "approve_invoice": 1,
+          "convert_currency": 1
+        }
+      },
+      {
+        "trace": "8838ef5490f54112879a04d5d1f0906d",
+        "conversation": "conv-88240-before",
+        "llm_calls": 12,
+        "tool_calls": 10,
+        "errors": 2,
+        "chat_errors": 1,
+        "tool_errors": 0,
+        "input_tokens": 66107,
+        "output_tokens": 988,
+        "total_tokens": 67095,
+        "cache_read_tokens": 32488,
+        "cost_usd": 0.01353,
+        "wall_seconds": 78.3,
+        "tools": {
+          "get_invoice": 1,
+          "get_appointment": 1,
+          "get_gate_note": 1,
+          "convert_to_pacific": 1,
+          "get_tariff": 4,
+          "compute_detention": 1,
+          "draft_dispute": 1
+        }
+      },
+      {
+        "trace": "7fcf779f9d554fde93ea7bdaafe7847f",
+        "conversation": "conv-88311-before",
+        "llm_calls": 11,
+        "tool_calls": 10,
+        "errors": 0,
+        "chat_errors": 0,
+        "tool_errors": 0,
+        "input_tokens": 66196,
+        "output_tokens": 739,
+        "total_tokens": 66935,
+        "cache_read_tokens": 34976,
+        "cost_usd": 0.012263,
+        "wall_seconds": 71.9,
+        "tools": {
+          "get_invoice": 1,
+          "get_appointment": 1,
+          "get_gate_note": 1,
+          "convert_to_pacific": 1,
+          "get_tariff": 4,
+          "compute_detention": 1,
+          "approve_invoice": 1
+        }
+      }
+    ],
+    "totals": {
+      "traces": 3,
+      "llm_calls": 41,
+      "tool_calls": 35,
+      "errors": 4,
+      "tool_errors": 0,
+      "input_tokens": 242449,
+      "output_tokens": 2831,
+      "total_tokens": 245280,
+      "cache_read_tokens": 130909,
+      "cost_usd": 0.044467
+    }
+  },
+  "after-2.0.0": {
+    "traces": [
+      {
+        "trace": "449b838612b047d29d1c0c24f297107c",
+        "conversation": "conv-88213-after",
+        "llm_calls": 8,
+        "tool_calls": 13,
+        "errors": 1,
+        "chat_errors": 0,
+        "tool_errors": 1,
+        "input_tokens": 24353,
+        "output_tokens": 1418,
+        "total_tokens": 25771,
+        "cache_read_tokens": 0,
+        "cost_usd": 0.010851,
+        "wall_seconds": 31.9,
+        "tools": {
+          "convert_currency": 1,
+          "get_invoice": 1,
+          "get_appointment": 1,
+          "get_gate_note": 1,
+          "get_tariff": 3,
+          "convert_to_pacific": 1,
+          "get_container_events": 2,
+          "get_contract_rider": 1,
+          "compute_detention": 1,
+          "draft_dispute": 1
+        }
+      },
+      {
+        "trace": "1332620a04b2414db72e90c99e427904",
+        "conversation": "conv-88240-after",
+        "llm_calls": 7,
+        "tool_calls": 8,
+        "errors": 2,
+        "chat_errors": 1,
+        "tool_errors": 0,
+        "input_tokens": 13279,
+        "output_tokens": 629,
+        "total_tokens": 13908,
+        "cache_read_tokens": 0,
+        "cost_usd": 0.005556,
+        "wall_seconds": 32.3,
+        "tools": {
+          "get_invoice": 1,
+          "get_appointment": 1,
+          "get_gate_note": 1,
+          "get_tariff": 2,
+          "convert_to_pacific": 1,
+          "compute_detention": 1,
+          "approve_invoice": 1
+        }
+      },
+      {
+        "trace": "f30b201f906e4bfaae051c438c2546d6",
+        "conversation": "conv-88311-after",
+        "llm_calls": 7,
+        "tool_calls": 10,
+        "errors": 0,
+        "chat_errors": 0,
+        "tool_errors": 0,
+        "input_tokens": 17044,
+        "output_tokens": 1102,
+        "total_tokens": 18146,
+        "cache_read_tokens": 0,
+        "cost_usd": 0.007868,
+        "wall_seconds": 30.6,
+        "tools": {
+          "get_invoice": 1,
+          "get_gate_note": 1,
+          "get_appointment": 1,
+          "convert_to_pacific": 1,
+          "get_tariff": 4,
+          "compute_detention": 1,
+          "draft_dispute": 1
+        }
+      }
+    ],
+    "totals": {
+      "traces": 3,
+      "llm_calls": 22,
+      "tool_calls": 31,
+      "errors": 3,
+      "tool_errors": 1,
+      "input_tokens": 54676,
+      "output_tokens": 3149,
+      "total_tokens": 57825,
+      "cache_read_tokens": 0,
+      "cost_usd": 0.024275
+    }
+  }
+}

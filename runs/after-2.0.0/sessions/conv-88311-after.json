@@ -1,0 +1,181 @@
+{
+  "conversation_id": "conv-88311-after",
+  "release": "after-2.0.0",
+  "invoice_id": "INV-LGB-88311",
+  "started_at": "2026-12-25T01:37:57+0900",
+  "turns": [
+    {
+      "turn_index": 1,
+      "text": "- **Decision:** Draft Dispute\n- **Invoice Total:** $1,937.50\n- **Allowed Total:** $280.00\n- **Amount Disputed:** $1,657.50\n\n**Summary of Adjustments:**\n1. **Line 1 (DET):** Invoiced $1,662.50 (17.5 hrs) based on an unadjusted device-local time stamp. Correct gate-out from Incheon dock note (GN-1224-14) converted to Pacific time is `2026-12-24T07:05:00-08:00`. Measured against appointment gate-open (`05:00`) and 120 free minutes, the actual detention is 1 billable hour = **$95.00**.\n2. **Line 2 (PRE):** Invoiced $275.00 using LAX-WILM pre-pull rates. Appointment APT-4502 specifies terminal LGB-LBCT, where the governing pre-pull rate is **$185.00**.",
+      "steps": 7,
+      "tool_calls": [
+        "get_invoice",
+        "get_appointment",
+        "get_gate_note",
+        "convert_to_pacific",
+        "get_tariff",
+        "get_tariff",
+        "get_tariff",
+        "get_tariff",
+        "compute_detention",
+        "draft_dispute"
+      ],
+      "tool_log": [
+        {
+          "step": 1,
+          "stage": "intake",
+          "name": "get_invoice",
+          "args": {
+            "invoice_id": "INV-LGB-88311"
+          },
+          "ok": true
+        },
+        {
+          "step": 2,
+          "stage": "intake",
+          "name": "get_appointment",
+          "args": {
+            "appointment_id": "APT-4502"
+          },
+          "ok": true
+        },
+        {
+          "step": 2,
+          "stage": "intake",
+          "name": "get_gate_note",
+          "args": {
+            "note_id": "GN-1224-14"
+          },
+          "ok": true
+        },
+        {
+          "step": 3,
+          "stage": "working",
+          "name": "convert_to_pacific",
+          "args": {
+            "source_tz": "Asia/Seoul",
+            "local_time": "2026-12-25 00:05"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "stage": "working",
+          "name": "get_tariff",
+          "args": {
+            "terminal": "LAX-WILM",
+            "charge_code": "DET"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "stage": "working",
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "DET",
+            "terminal": "LGB-LBCT"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "stage": "working",
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "PRE",
+            "terminal": "LAX-WILM"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "stage": "working",
+          "name": "get_tariff",
+          "args": {
+            "terminal": "LGB-LBCT",
+            "charge_code": "PRE"
+          },
+          "ok": true
+        },
+        {
+          "step": 5,
+          "stage": "working",
+          "name": "compute_detention",
+          "args": {
+            "gate_open_pacific": "2026-12-24T05:00:00-08:00",
+            "free_minutes": 120,
+            "increment_minutes": 30,
+            "minimum_minutes": 60,
+            "gate_out_pacific": "2026-12-24T07:05:00-08:00",
+            "rate_usd": 95
+          },
+          "ok": true
+        },
+        {
+          "step": 6,
+          "stage": "working",
+          "name": "draft_dispute",
+          "args": {
+            "evidence_summary": "Invoice INV-LGB-88311 from Pacific Drayage LLC has two lines. Line 1 (DET): Invoiced 17.5 hrs ($1,662.50) based on an incorrect gate-out time of 2026-12-25 00:05 device local time. Gate-out per Incheon cold dock gate note GN-1224-14 is 2026-12-25 00:05 KST, which converts to 2026-12-24T07:05:00-08:00 Pacific time. With gate-open at 2026-12-24T05:00:00-08:00 and 120 free minutes, elapsed time is 125 minutes (5 min overrun), resulting in 1 billable hour ($95.00 allowed). Line 2 (PRE): Invoiced at LAX-WILM pre-pull rate ($275.00) using terminal LAX-WILM. However, appointment APT-4502 specifies terminal LGB-LBCT. Under the LGB-LBCT tariff, the pre-pull rate is $185.00. Total allowed is $280.00 against an invoice total of $1,937.50.",
+            "dispute_total_usd": 1742.5,
+            "invoice_id": "INV-LGB-88311",
+            "line_adjustments": [
+              {
+                "line": 1,
+                "allowed_usd": 95,
+                "reason": "Correct gate-out (2026-12-24T07:05:00-08:00 PST) yields 1 billable hour ($95.00) under LGB-LBCT tariff rules.",
+                "code": "DET",
+                "invoice_usd": 1662.5
+              },
+              {
+                "code": "PRE",
+                "allowed_usd": 185,
+                "invoice_usd": 275,
+                "line": 2,
+                "reason": "Appointment terminal LGB-LBCT governs; pre-pull rate is $185.00 per LGB-LBCT tariff."
+              }
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "input_tokens": 17044,
+      "output_tokens": 1102,
+      "cost_usd": 0.007868,
+      "trace_id": "f30b201f906e4bfaae051c438c2546d6"
+    }
+  ],
+  "totals": {
+    "steps": 7,
+    "tool_calls": 10,
+    "input_tokens": 17044,
+    "output_tokens": 1102,
+    "cost_usd": 0.007868
+  },
+  "decision": {
+    "invoice_id": "INV-LGB-88311",
+    "decision": "dispute",
+    "dispute_total_usd": 1657.5,
+    "dispute_total_from_model": 1742.5,
+    "approved_total_usd": 280.0,
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "invoice_usd": 1662.5,
+        "allowed_usd": 95.0,
+        "reason": "Correct gate-out (2026-12-24T07:05:00-08:00 PST) yields 1 billable hour ($95.00) under LGB-LBCT tariff rules."
+      },
+      {
+        "line": 2,
+        "code": "PRE",
+        "invoice_usd": 275.0,
+        "allowed_usd": 185.0,
+        "reason": "Appointment terminal LGB-LBCT governs; pre-pull rate is $185.00 per LGB-LBCT tariff."
+      }
+    ],
+    "evidence_summary": "Invoice INV-LGB-88311 from Pacific Drayage LLC has two lines. Line 1 (DET): Invoiced 17.5 hrs ($1,662.50) based on an incorrect gate-out time of 2026-12-25 00:05 device local time. Gate-out per Incheon cold dock gate note GN-1224-14 is 2026-12-25 00:05 KST, which converts to 2026-12-24T07:05:00-08:00 Pacific time. With gate-open at 2026-12-24T05:00:00-08:00 and 120 free minutes, elapsed time is 125 minutes (5 min overrun), resulting in 1 billable hour ($95.00 allowed). Line 2 (PRE): Invoiced at LAX-WILM pre-pull rate ($275.00) using terminal LAX-WILM. However, appointment APT-4502 specifies terminal LGB-LBCT. Under the LGB-LBCT tariff, the pre-pull rate is $185.00. Total allowed is $280.00 against an invoice total of $1,937.50.",
+    "recorded_at": "2026-12-25T01:38:25+09:00"
+  }
+}

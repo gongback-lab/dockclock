@@ -1,0 +1,39 @@
+{
+  "release": "after-2.0.0",
+  "invoices": {
+    "INV-LAX-88213": {
+      "decision": "dispute",
+      "correct_decision": true,
+      "lines_right": 3,
+      "lines_total": 3,
+      "allowed_total": 327.5,
+      "truth_allowed_total": 327.5,
+      "dispute_total": 1835.0,
+      "overpayment_usd": 0.0
+    },
+    "INV-LAX-88240": {
+      "decision": "approve",
+      "correct_decision": true,
+      "lines_right": 2,
+      "lines_total": 2,
+      "allowed_total": 280.0,
+      "truth_allowed_total": 280.0,
+      "dispute_total": 0.0,
+      "overpayment_usd": 0.0
+    },
+    "INV-LGB-88311": {
+      "decision": "dispute",
+      "correct_decision": true,
+      "lines_right": 2,
+      "lines_total": 2,
+      "allowed_total": 280.0,
+      "truth_allowed_total": 280.0,
+      "dispute_total": 1657.5,
+      "overpayment_usd": 0.0
+    }
+  },
+  "invoices_correct": 3,
+  "lines_right": 7,
+  "lines_total": 7,
+  "net_overpayment_usd": 0.0
+}

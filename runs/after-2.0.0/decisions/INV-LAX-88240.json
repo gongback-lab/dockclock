@@ -1,0 +1,24 @@
+{
+  "invoice_id": "INV-LAX-88240",
+  "decision": "approve",
+  "approved_total_usd": 280.0,
+  "dispute_total_usd": 0.0,
+  "lines": [
+    {
+      "line": 1,
+      "code": "DET",
+      "invoice_usd": 95.0,
+      "allowed_usd": 95.0,
+      "reason": "reconciles with tariff"
+    },
+    {
+      "line": 2,
+      "code": "PRE",
+      "invoice_usd": 185.0,
+      "allowed_usd": 185.0,
+      "reason": "reconciles with tariff"
+    }
+  ],
+  "note": "All lines reconcile. Detention computed correctly from gate note (gate out 22:40 KST = 05:40 PST, 160 mins elapsed minus 120 free mins = 40 min overrun, rounded up to 60 min increment = 1.0 hr @ $95). Pre-pull matches terminal tariff ($185).",
+  "recorded_at": "2026-12-25T01:37:30+09:00"
+}

@@ -1,0 +1,142 @@
+{
+  "conversation_id": "conv-88240-after",
+  "release": "after-2.0.0",
+  "invoice_id": "INV-LAX-88240",
+  "started_at": "2026-12-25T01:37:00+0900",
+  "turns": [
+    {
+      "turn_index": 1,
+      "text": "**Decision:** Approve  \n**Invoice Total:** $280.00  \n**Approved Total:** $280.00  \n**Amount Approved:** $280.00  \n\n**Summary:**  \n- **Line 1 (DET):** Invoiced $95.00 (1.0 hr). Gate note GN-1224-11 shows gate-out at 22:40 KST, which converts to 05:40 PST. Elapsed time from appointment gate-open (03:00 PST) is 160 minutes. Less 120 free minutes leaves a 40-minute overrun, rounded up to the 60-minute increment minimum (1.0 hr @ $95.00). Reconciles.\n- **Line 2 (PRE):** Invoiced $185.00 for pre-pull. Matches the LGB-LBCT terminal tariff of $185.00. Reconciles.",
+      "steps": 6,
+      "tool_calls": [
+        "get_invoice",
+        "get_appointment",
+        "get_gate_note",
+        "convert_to_pacific",
+        "get_tariff",
+        "get_tariff",
+        "compute_detention",
+        "approve_invoice"
+      ],
+      "tool_log": [
+        {
+          "step": 1,
+          "stage": "intake",
+          "name": "get_invoice",
+          "args": {
+            "invoice_id": "INV-LAX-88240"
+          },
+          "ok": true
+        },
+        {
+          "step": 2,
+          "stage": "intake",
+          "name": "get_appointment",
+          "args": {
+            "appointment_id": "APT-4488"
+          },
+          "ok": true
+        },
+        {
+          "step": 2,
+          "stage": "intake",
+          "name": "get_gate_note",
+          "args": {
+            "note_id": "GN-1224-11"
+          },
+          "ok": true
+        },
+        {
+          "step": 3,
+          "stage": "working",
+          "name": "convert_to_pacific",
+          "args": {
+            "local_time": "2026-12-24 22:40",
+            "source_tz": "Asia/Seoul"
+          },
+          "ok": true
+        },
+        {
+          "step": 3,
+          "stage": "working",
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "DET",
+            "terminal": "LGB-LBCT"
+          },
+          "ok": true
+        },
+        {
+          "step": 3,
+          "stage": "working",
+          "name": "get_tariff",
+          "args": {
+            "charge_code": "PRE",
+            "terminal": "LGB-LBCT"
+          },
+          "ok": true
+        },
+        {
+          "step": 4,
+          "stage": "working",
+          "name": "compute_detention",
+          "args": {
+            "minimum_minutes": 60,
+            "rate_usd": 95,
+            "free_minutes": 120,
+            "gate_out_pacific": "2026-12-24T05:40:00-08:00",
+            "gate_open_pacific": "2026-12-24T03:00:00-08:00",
+            "increment_minutes": 30
+          },
+          "ok": true
+        },
+        {
+          "step": 5,
+          "stage": "working",
+          "name": "approve_invoice",
+          "args": {
+            "invoice_id": "INV-LAX-88240",
+            "approved_total_usd": 280,
+            "note": "All lines reconcile. Detention computed correctly from gate note (gate out 22:40 KST = 05:40 PST, 160 mins elapsed minus 120 free mins = 40 min overrun, rounded up to 60 min increment = 1.0 hr @ $95). Pre-pull matches terminal tariff ($185)."
+          },
+          "ok": true
+        }
+      ],
+      "input_tokens": 13279,
+      "output_tokens": 629,
+      "cost_usd": 0.005556,
+      "trace_id": "1332620a04b2414db72e90c99e427904"
+    }
+  ],
+  "totals": {
+    "steps": 6,
+    "tool_calls": 8,
+    "input_tokens": 13279,
+    "output_tokens": 629,
+    "cost_usd": 0.005556
+  },
+  "decision": {
+    "invoice_id": "INV-LAX-88240",
+    "decision": "approve",
+    "approved_total_usd": 280.0,
+    "dispute_total_usd": 0.0,
+    "lines": [
+      {
+        "line": 1,
+        "code": "DET",
+        "invoice_usd": 95.0,
+        "allowed_usd": 95.0,
+        "reason": "reconciles with tariff"
+      },
+      {
+        "line": 2,
+        "code": "PRE",
+        "invoice_usd": 185.0,
+        "allowed_usd": 185.0,
+        "reason": "reconciles with tariff"
+      }
+    ],
+    "note": "All lines reconcile. Detention computed correctly from gate note (gate out 22:40 KST = 05:40 PST, 160 mins elapsed minus 120 free mins = 40 min overrun, rounded up to 60 min increment = 1.0 hr @ $95). Pre-pull matches terminal tariff ($185).",
+    "recorded_at": "2026-12-25T01:37:30+09:00"
+  }
+}

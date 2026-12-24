@@ -1,0 +1,32 @@
+{
+  "invoice_id": "INV-LAX-88213",
+  "decision": "dispute",
+  "dispute_total_usd": 1835.0,
+  "dispute_total_from_model": 1835.0,
+  "approved_total_usd": 327.5,
+  "lines": [
+    {
+      "line": 1,
+      "code": "DET",
+      "invoice_usd": 1757.5,
+      "allowed_usd": 142.5,
+      "reason": "Gate-out at 07:10:00-08:00 minus gate-open 04:00:00-08:00 minus 120 min free time leaves 70 min overrun, rounding to 90 billable min (1.5 hrs) = $142.50."
+    },
+    {
+      "line": 2,
+      "code": "CHS",
+      "invoice_usd": 130.0,
+      "allowed_usd": 0.0,
+      "reason": "Chassis split fee waived per carrier event EV-8842 (waiver true under contract rider 4.2)."
+    },
+    {
+      "line": 3,
+      "code": "PRE",
+      "invoice_usd": 275.0,
+      "allowed_usd": 185.0,
+      "reason": "Appointment terminal LGB-LBCT tariff rate for pre-pull is $185.00 instead of LAX-WILM rate of $275.00."
+    }
+  ],
+  "evidence_summary": "Line 1 (DET): Invoiced 18.5 hrs ($1,757.50), but gate-out at Incheon was 2026-12-25 00:10 KST (2026-12-24 07:10:00-08:00 Pacific). Gate-open was 2026-12-24 04:00:00-08:00. Total elapsed time is 190 minutes. With 120 minutes free time, overrun is 70 minutes. Rounded up to the nearest 30-min increment gives 90 billable minutes (1.5 hrs) at $95.00/hr = $142.50 allowed. Line 2 (CHS): Invoiced $130.00 for chassis split, but event feed shows a waiver event (EV-8842) for chassis swap waived under contract rider 4.2 ($0.00 allowed). Line 3 (PRE): Invoiced $275.00 for pre-pull at terminal LAX-WILM, but appointment terminal LGB-LBCT governs per contract and its tariff PRE rate is $185.00 ($185.00 allowed). Total allowed: $327.50. Total disputed: $1,835.00.",
+  "recorded_at": "2026-12-25T01:36:26+09:00"
+}
